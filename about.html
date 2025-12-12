@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>About Us - Scentorium | The Art of Fine Fragrance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Promotional Brand Marquee -->
+    <div class="promo-brand-marquee">
+        <div class="marquee-wrapper">
+            <div class="marquee-track" id="promoBrandTrack">
+                <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+                <span class="promo-item">✨ New DIOR Collection Available Now</span>
+                <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+                <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+                <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+                <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+                <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+                <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+                <span class="promo-item">✨ New DIOR Collection Available Now</span>
+                <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+                <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+                <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+                <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+                <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+                <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <h1>Scentorium</h1>
+        <nav class="nav2-links">
+            <div class="search-container">
+                <form class="search-form" action="/search" method="GET">
+                    <input type="text" name="q" placeholder="Search...">
+                    <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+                </form>
+            </div>
+
+            <ul>
+                <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+                <li>
+                    <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+                        <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+                        <span class="wishlist-count" id="wishlistCount">0</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="checkout.html" id="cartTrigger" style="position: relative;">
+                        <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav1-links">
+        <ul>
+            <li class="nav-item dropdown">
+                <a href="catalog.html" class="nav-link">Shop By Brand <i class='bx bx-chevron-down'></i></a>
+                <div class="dropdown-menu">
+                    <div class="dropdown-section">
+                        <h4 class="dropdown-title">Popular Brands</h4>
+                        <a href="catalog.html?brand=dior" class="dropdown-link">Dior</a>
+                        <a href="catalog.html?brand=chanel" class="dropdown-link">Chanel</a>
+                        <a href="catalog.html?brand=versace" class="dropdown-link">Versace</a>
+                        <a href="catalog.html?brand=gucci" class="dropdown-link">Gucci</a>
+                        <a href="catalog.html?brand=calvin-klein" class="dropdown-link">Calvin Klein</a>
+                        <a href="catalog.html?brand=hugo-boss" class="dropdown-link">Hugo Boss</a>
+                        <a href="catalog.html" class="dropdown-link view-all">View All Brands</a>
+                    </div>
+                </div>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="catalog.html?category=men" class="nav-link">Men <i class='bx bx-chevron-down'></i></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="catalog.html?category=women" class="nav-link">Women <i class='bx bx-chevron-down'></i></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="catalog.html?category=unisex" class="nav-link">Unisex <i class='bx bx-chevron-down'></i></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="catalog.html?category=gift-sets" class="nav-link">Gift Sets <i class='bx bx-chevron-down'></i></a>
+            </li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About us</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            <li class="nav-item"><a href="#sale" class="nav-link REDSALE">Sale</a></li>
+        </ul>
+    </nav>
+
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb-container">
+        <div class="breadcrumb">
+            <ol>
+                <li><a href="index.html"><i class='bx bx-home'></i> Home</a></li>
+                <li><span>About Us</span></li>
+            </ol>
+        </div>
+    </div>
+
+    <main class="about-main">
+        <!-- Hero Section with Split Design -->
+        <section class="about-hero-split">
+            <div class="hero-left">
+                <div class="hero-text-content">
+                    <div class="hero-eyebrow">
+                        <span class="eyebrow-line"></span>
+                        <span class="eyebrow-text">Est. 2020</span>
+                        <span class="eyebrow-line"></span>
+                    </div>
+                    <h1 class="hero-main-title">Scentorium</h1>
+                    <h2 class="hero-sub-title">Your Gateway to Luxury Fragrance</h2>
+                    <p class="hero-description">Discover authentic designer perfumes and exclusive niche fragrances from the world's most prestigious houses. We bring luxury scents within reach.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">80+</span>
+                            <span class="stat-label">Countries Served</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Premium Fragrances</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-stack">
+                    <div class="image-card primary">
+                        <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (1).jpg" alt="Luxury fragrances">
+                        <div class="image-overlay">
+                            <span class="overlay-text">Premium Collection</span>
+                        </div>
+                    </div>
+                    <div class="image-card secondary">
+                        <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (6).jpg" alt="Artisan perfumes">
+                        <div class="image-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Floating Mission Statement -->
+        <section class="floating-mission">
+            <div class="mission-container">
+                <div class="mission-content">
+                    <div class="mission-icon">
+                        <i class='bx bx-diamond'></i>
+                    </div>
+                    <blockquote class="mission-quote">
+                        "Making luxury fragrance accessible to everyone, while ensuring authenticity and exceptional customer experience."
+                    </blockquote>
+                    <cite class="mission-author">
+                        <span class="author-name">Scentorium Team</span>
+                        <span class="author-title">Fragrance Specialists</span>
+                    </cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- Immersive Story Section -->
+        <section class="immersive-story">
+            <div class="story-wrapper">
+                <div class="story-timeline">
+                    <div class="timeline-item" data-year="2020">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>The Beginning</h3>
+                            <p>Scentorium was founded with a mission to make authentic luxury fragrances accessible to fragrance enthusiasts worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2021">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Brand Partnerships</h3>
+                            <p>Established partnerships with authorized distributors of major fragrance houses including Chanel, Dior, Tom Ford, and Creed.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2022">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Global Reach</h3>
+                            <p>Expanded shipping to over 80 countries, bringing authentic designer and niche fragrances to customers worldwide.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2024">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Present Day</h3>
+                            <p>Serving over 50,000 satisfied customers with a curated collection of 500+ authentic luxury fragrances.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-visual">
+                    <div class="visual-card">
+                        <div class="card-content">
+                            <div class="metric-large">4+</div>
+                            <div class="metric-label">Years of Excellence</div>
+                            <div class="metric-description">Dedicated to bringing you authentic luxury fragrances</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Showcase -->
+        <section class="values-showcase">
+            <div class="values-header-section">
+                <div class="section-label">Our Core Values</div>
+                <h2 class="values-main-title">What Drives Our Passion</h2>
+            </div>
+
+            <div class="values-grid-modern">
+                <div class="value-card-modern authenticity">
+                    <div class="card-background"></div>
+                    <div class="card-icon-modern">
+                        <i class='bx bx-certification'></i>
+                    </div>
+                    <h3>Authenticity</h3>
+                    <p>Every fragrance is verified and sourced directly from authorized distributors, ensuring 100% authenticity.</p>
+                    <div class="card-footer">
+                        <span class="footer-metric">100% Authentic</span>
+                    </div>
+                </div>
+
+                <div class="value-card-modern excellence">
+                    <div class="card-background"></div>
+                    <div class="card-icon-modern">
+                        <i class='bx bx-award'></i>
+                    </div>
+                    <h3>Excellence</h3>
+                    <p>We maintain the highest standards in product curation, customer service, and delivery experience.</p>
+                    <div class="card-footer">
+                        <span class="footer-metric">4.9/5 Rating</span>
+                    </div>
+                </div>
+
+                <div class="value-card-modern innovation">
+                    <div class="card-background"></div>
+                    <div class="card-icon-modern">
+                        <i class='bx bx-bulb'></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Continuously evolving our technology and services to provide personalized fragrance experiences.</p>
+                    <div class="card-footer">
+                        <span class="footer-metric">AI-Powered</span>
+                    </div>
+                </div>
+
+                <div class="value-card-modern sustainability">
+                    <div class="card-background"></div>
+                    <div class="card-icon-modern">
+                        <i class='bx bx-leaf'></i>
+                    </div>
+                    <h3>Sustainability</h3>
+                    <p>Committed to environmental responsibility through eco-friendly packaging and carbon-neutral shipping.</p>
+                    <div class="card-footer">
+                        <span class="footer-metric">Carbon Neutral</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Spotlight -->
+        <section class="team-spotlight">
+            <div class="team-intro">
+                <div class="section-label">Our Commitment</div>
+                <h2 class="team-title">The Scentorium Promise</h2>
+                <p class="team-subtitle">Our dedicated team of fragrance specialists work tirelessly to source, authenticate, and deliver the finest luxury fragrances directly to your doorstep.</p>
+            </div>
+
+            <div class="team-showcase">
+                <div class="team-member-feature">
+                    <div class="member-visual">
+                        <div class="member-photo">
+                            <div class="photo-placeholder">
+                                <i class='bx bx-store'></i>
+                            </div>
+                            <div class="member-highlight"></div>
+                        </div>
+                        <div class="member-credentials">
+                            <div class="credential-item">
+                                <i class='bx bx-certification'></i>
+                                <span>Authorized Retailer</span>
+                            </div>
+                            <div class="credential-item">
+                                <i class='bx bx-shield-check'></i>
+                                <span>100% Authentic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-details">
+                        <h3 class="member-name">Scentorium</h3>
+                        <p class="member-role">Luxury Fragrance Specialists</p>
+                        <p class="member-bio">We are passionate fragrance enthusiasts dedicated to bringing you authentic luxury scents from the world's finest houses. Every bottle is sourced from authorized distributors and guaranteed authentic.</p>
+                        <div class="member-specialties">
+                            <span class="specialty-tag">Designer Fragrances</span>
+                            <span class="specialty-tag">Niche Collections</span>
+                            <span class="specialty-tag">Authentication</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-grid-compact">
+                    <div class="team-member-compact">
+                        <div class="member-avatar">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="member-info-compact">
+                            <h4>Sourcing Team</h4>
+                            <p>Product Specialists</p>
+                            <div class="member-tags">
+                                <span>Authorized Dealers</span>
+                                <span>Global Network</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-compact">
+                        <div class="member-avatar">
+                            <i class='bx bx-support'></i>
+                        </div>
+                        <div class="member-info-compact">
+                            <h4>Customer Care</h4>
+                            <p>Experience Specialists</p>
+                            <div class="member-tags">
+                                <span>24/7 Support</span>
+                                <span>Expert Advice</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member-compact">
+                        <div class="member-avatar">
+                            <i class='bx bx-check-shield'></i>
+                        </div>
+                        <div class="member-info-compact">
+                            <h4>Quality Assurance</h4>
+                            <p>Authentication Team</p>
+                            <div class="member-tags">
+                                <span>Verification</span>
+                                <span>Quality Control</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Journey -->
+        <section class="experience-journey">
+            <div class="journey-header">
+                <h2 class="journey-title">Your Fragrance Journey</h2>
+                <p class="journey-subtitle">From discovery to delivery, every step is crafted with care</p>
+            </div>
+
+            <div class="journey-steps">
+                <div class="journey-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class='bx bx-search-alt-2'></i>
+                    </div>
+                    <h3>Browse</h3>
+                    <p>Explore our curated collection of 500+ authentic designer and niche fragrances from prestigious houses.</p>
+                </div>
+
+                <div class="journey-connector"></div>
+
+                <div class="journey-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class='bx bx-cart-add'></i>
+                    </div>
+                    <h3>Select</h3>
+                    <p>Choose your perfect fragrance with detailed descriptions, notes, and authentic product photos.</p>
+                </div>
+
+                <div class="journey-connector"></div>
+
+                <div class="journey-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class='bx bx-package'></i>
+                    </div>
+                    <h3>Receive</h3>
+                    <p>Get your authentic fragrance delivered worldwide with secure packaging and tracking.</p>
+                </div>
+
+                <div class="journey-connector"></div>
+
+                <div class="journey-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <i class='bx bx-star'></i>
+                    </div>
+                    <h3>Enjoy</h3>
+                    <p>Experience luxury fragrance with confidence, backed by our authenticity guarantee.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="cta-immersive">
+            <div class="cta-background">
+                <div class="cta-overlay"></div>
+            </div>
+            <div class="cta-content-modern">
+                <div class="cta-badge">
+                    <span>Begin Your Journey</span>
+                </div>
+                <h2 class="cta-title">Find Your Perfect Fragrance</h2>
+                <p class="cta-description">Join over 50,000 satisfied customers who trust Scentorium for authentic luxury fragrances.</p>
+
+                <div class="cta-actions">
+                    <a href="index.html" class="cta-button-primary">
+                        <span>Shop Now</span>
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                    <a href="contact.html" class="cta-button-secondary">
+                        <i class='bx bx-support'></i>
+                        <span>Get Help</span>
+                    </a>
+                </div>
+
+                <div class="cta-guarantees">
+                    <div class="guarantee-item">
+                        <i class='bx bx-certification'></i>
+                        <span>100% Authentic</span>
+                    </div>
+                    <div class="guarantee-divider"></div>
+                    <div class="guarantee-item">
+                        <i class='bx bx-world'></i>
+                        <span>Free Worldwide Shipping</span>
+                    </div>
+                    <div class="guarantee-divider"></div>
+                    <div class="guarantee-item">
+                        <i class='bx bx-refresh'></i>
+                        <span>30-Day Returns</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-sidebar-header">
+            <div class="cart-header-links">
+                <span>Wishlist(0)</span>
+                <span>My Account</span>
+                <span class="active">Bag(0)</span>
+            </div>
+            <button class="cart-sidebar-close" id="cartSidebarClose">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+
+        <div class="cart-sidebar-body">
+            <div class="cart-items-list" id="cartItemsList">
+                <div class="cart-empty-state" id="cartEmptyState">
+                    <div class="empty-bag-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7.5 7.5C7.5 5.01472 9.51472 3 12 3C14.4853 3 16.5 5.01472 16.5 7.5V8.5H19C19.5523 8.5 20 8.94772 20 9.5V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V9.5C4 8.94772 4.44772 8.5 5 8.5H7.5V7.5Z" stroke="currentColor" stroke-width="1.5"/>
+                            <circle cx="9" cy="14" r="0.5" fill="currentColor"/>
+                            <circle cx="15" cy="14" r="0.5" fill="currentColor"/>
+                            <path d="M9 16.5C9.91667 17.1667 11.0833 17.1667 12 16.5C12.9167 17.1667 14.0833 17.1667 15 16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>Your shopping bag is empty</h3>
+                    <p>You have no items in your shopping bag. Let's go buy something!</p>
+                    <button class="continue-shopping-btn" id="continueShopping">
+                        Continue Shopping
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-sidebar-footer" id="cartSidebarFooter" style="display: none;">
+            <div class="cart-total-section">
+                <div class="cart-subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="cart-total-final">
+                    <span>Total:</span>
+                    <span id="cartSidebarTotal">$0.00</span>
+                </div>
+            </div>
+
+            <button class="cart-checkout-btn" id="cartSidebarCheckout">
+                <i class='bx bx-lock'></i>
+                Secure Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="timescale-footer">
+        <div class="footer-container">
+            <!-- Main Footer Grid -->
+            <div class="footer-grid">
+                <!-- Brand Section -->
+                <div class="footer-brand-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class='bx bx-diamond'></i>
+                        </div>
+                        <span class="logo-text">Scentorium</span>
+                    </div>
+                    <p class="brand-tagline">Crafting memorable moments through the art of fine fragrance</p>
+                </div>
+
+                <!-- Products Column -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Collections</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Men's Fragrances</a></li>
+                        <li><a href="#">Women's Fragrances</a></li>
+                        <li><a href="#">Unisex Scents</a></li>
+                        <li><a href="#">Niche & Artisan</a></li>
+                        <li><a href="#">Limited Editions</a></li>
+                        <li><a href="#">Travel Sizes</a></li>
+                    </ul>
+                </div>
+
+                <!-- Learn Column -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Discover</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Fragrance Guide</a></li>
+                        <li><a href="#">Scent Notes</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="#">New Releases</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Column -->
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Section -->
+                <div class="footer-newsletter-section">
+                    <h4 class="newsletter-title">Subscribe to the Scentorium Newsletter</h4>
+                    <form class="newsletter-form" id="footerNewsletterForm">
+                        <input 
+                            type="email" 
+                            placeholder="Your email" 
+                            required 
+                            id="footerNewsletterEmail"
+                            class="newsletter-input"
+                        >
+                        <button type="submit" class="newsletter-button">Subscribe</button>
+                    </form>
+                    <p class="newsletter-disclaimer">
+                        By submitting, you acknowledge Scentorium's <a href="privacy-policy.html">Privacy Policy</a>
+                    </p>
+
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                        <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                        <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Methods Section -->
+            <div class="footer-payment-methods">
+                <div class="payment-section">
+                    <h4 class="payment-title">Secure Payment Methods</h4>
+                    <div class="payment-icons-grid">
+                        <div class="payment-item">
+                            <i class='bx bxl-visa'></i>
+                            <span>Visa</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class='bx bxl-mastercard'></i>
+                            <span>Mastercard</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class='bx bxl-paypal'></i>
+                            <span>PayPal</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class='bx bx-credit-card'></i>
+                            <span>Amex</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class='bx bxl-apple'></i>
+                            <span>Apple Pay</span>
+                        </div>
+                        <div class="payment-item">
+                            <i class='bx bxl-google'></i>
+                            <span>Google Pay</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="security-section">
+                    <div class="security-badge">
+                        <i class='bx bx-shield-check'></i>
+                        <span>SSL Secured</span>
+                    </div>
+                    <div class="security-badge">
+                        <i class='bx bx-lock-alt'></i>
+                        <span>Privacy Protected</span>
+                    </div>
+                    <div class="security-badge">
+                        <i class='bx bx-badge-check'></i>
+                        <span>100% Authentic</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Scentorium Inc. All rights reserved.</p>
+                </div>
+                <div class="footer-legal-links">
+                    <a href="privacy-preferences.html">Privacy preferences</a>
+                    <a href="return-policy.html">Returns</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" title="Back to top">
+        <i class='bx bx-chevron-up'></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="about.js"></script>
+</body>
+</html>

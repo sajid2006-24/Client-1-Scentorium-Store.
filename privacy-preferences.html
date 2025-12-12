@@ -1,0 +1,498 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Preferences - Scentorium</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="legal.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  </head>
+  <body>
+    <div class="bar">
+      <div class="center">Free shipping on orders over $50! Limited time only.</div>
+      <div class="right">Customer Service: 1-800-SCENT-01</div>
+    </div>
+
+    <header class="header">
+      <h1><a href="index.html">Scentorium</a></h1>
+      <nav class="nav2-links">
+        <div class="search-container">
+          <form class="search-form" action="/search" method="GET">
+            <input type="text" name="q" placeholder="Search...">
+            <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+          </form>
+        </div>
+        <ul>
+          <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+          <li>
+            <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+              <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+              <span class="wishlist-count" id="wishlistCount">0</span>
+            </a>
+          </li>
+          <li>
+            <a href="checkout.html" id="cartTrigger" style="position: relative;">
+              <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <nav class="nav1-links">
+      <ul>
+        <li><a href="catalog.html">Shop By Brand</a></li>
+        <li><a href="#about">Christian Dior</a></li>
+        <li><a href="#contact">Creed</a></li>
+        <li><a href="index.html">Giorgio Arman</a></li>
+        <li><a href="#about">Dolce & Gabbana</a></li>
+        <li><a href="#contact">Givenchy</a></li>
+        <li><a href="index.html">Versace</a></li>
+        <li><a href="#about">Prada</a></li>
+        <li><a href="#contact">Burberry</a></li>
+        <li><a href="index.html">Guerlain</a></li>
+        <li><a href="#about">Hermes</a></li>
+        <li><a href="#sale" class="REDSALE">Sale</a></li>
+      </ul>
+    </nav>
+
+    <div class="breadcrumb-container">
+      <nav class="breadcrumb">
+        <ol>
+          <li><a href="index.html"><i class='bx bx-home'></i> Home</a></li>
+          <li><span>Privacy Preferences</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <main class="legal-page privacy-preferences">
+      <div class="legal-container">
+        <header class="legal-header">
+          <h1>Privacy Preferences Center</h1>
+          <p class="last-updated">Manage your privacy settings and data preferences</p>
+          <div class="preferences-summary">
+            <p>Control how your personal information is used and customize your privacy settings. Changes are saved automatically.</p>
+          </div>
+        </header>
+
+        <div class="legal-content">
+          <section class="legal-section">
+            <h2>Cookie & Tracking Preferences</h2>
+            <p class="section-description">Manage how we use cookies and tracking technologies on your device.</p>
+            
+            <div class="preference-groups">
+              <div class="preference-group">
+                <div class="preference-header">
+                  <h3><i class='bx bx-cog'></i> Essential Cookies</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="essential-cookies" checked disabled>
+                    <label for="essential-cookies" class="slider"></label>
+                  </div>
+                </div>
+                <p class="preference-description">Required for basic website functionality including shopping cart, account access, and security. These cannot be disabled.</p>
+                <div class="preference-details">
+                  <strong>Examples:</strong> Login status, shopping cart contents, language preferences, security tokens
+                </div>
+              </div>
+
+              <div class="preference-group">
+                <div class="preference-header">
+                  <h3><i class='bx bx-bar-chart'></i> Analytics Cookies</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="analytics-cookies" checked>
+                    <label for="analytics-cookies" class="slider"></label>
+                  </div>
+                </div>
+                <p class="preference-description">Help us understand how visitors interact with our website to improve performance and user experience.</p>
+                <div class="preference-details">
+                  <strong>Examples:</strong> Page views, time on site, bounce rate, popular products, search terms
+                </div>
+              </div>
+
+              <div class="preference-group">
+                <div class="preference-header">
+                  <h3><i class='bx bx-target-lock'></i> Marketing Cookies</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="marketing-cookies">
+                    <label for="marketing-cookies" class="slider"></label>
+                  </div>
+                </div>
+                <p class="preference-description">Used to deliver personalized advertisements and track the effectiveness of marketing campaigns.</p>
+                <div class="preference-details">
+                  <strong>Examples:</strong> Ad targeting, campaign tracking, social media pixels, retargeting
+                </div>
+              </div>
+
+              <div class="preference-group">
+                <div class="preference-header">
+                  <h3><i class='bx bx-customize'></i> Personalization Cookies</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="personalization-cookies" checked>
+                    <label for="personalization-cookies" class="slider"></label>
+                  </div>
+                </div>
+                <p class="preference-description">Enable personalized content, product recommendations, and customized shopping experience.</p>
+                <div class="preference-details">
+                  <strong>Examples:</strong> Product recommendations, wishlist sync, browsing history, preference settings
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="legal-section">
+            <h2>Communication Preferences</h2>
+            <p class="section-description">Choose what types of communications you'd like to receive from us.</p>
+            
+            <div class="communication-preferences">
+              <div class="comm-category">
+                <h3><i class='bx bx-envelope'></i> Email Communications</h3>
+                
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Order Updates</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="order-emails" checked disabled>
+                      <label for="order-emails" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Essential order confirmations, shipping updates, and delivery notifications. Cannot be disabled.</p>
+                </div>
+
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Promotional Offers</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="promo-emails" checked>
+                      <label for="promo-emails" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Special deals, sales notifications, new product announcements, and exclusive offers.</p>
+                </div>
+
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Fragrance Tips & Trends</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="tips-emails">
+                      <label for="tips-emails" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Fragrance guides, styling tips, seasonal recommendations, and industry trends.</p>
+                </div>
+
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Account & Security</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="security-emails" checked disabled>
+                      <label for="security-emails" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Account security alerts, password changes, and important policy updates. Cannot be disabled.</p>
+                </div>
+              </div>
+
+              <div class="comm-category">
+                <h3><i class='bx bx-message'></i> SMS Notifications</h3>
+                
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Shipping Alerts</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="shipping-sms">
+                      <label for="shipping-sms" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Text notifications for order shipment and delivery updates.</p>
+                </div>
+
+                <div class="comm-option">
+                  <div class="comm-header">
+                    <h4>Flash Sales</h4>
+                    <div class="toggle-switch">
+                      <input type="checkbox" id="flash-sms">
+                      <label for="flash-sms" class="slider"></label>
+                    </div>
+                  </div>
+                  <p>Time-sensitive sale notifications and limited-time offers.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="legal-section">
+            <h2>Data Sharing Preferences</h2>
+            <p class="section-description">Control how your information is shared with third parties.</p>
+            
+            <div class="data-sharing-options">
+              <div class="sharing-option">
+                <div class="sharing-header">
+                  <h3><i class='bx bx-share'></i> Partner Recommendations</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="partner-sharing">
+                    <label for="partner-sharing" class="slider"></label>
+                  </div>
+                </div>
+                <p>Allow us to share your fragrance preferences with select partners to provide relevant product recommendations.</p>
+              </div>
+
+              <div class="sharing-option">
+                <div class="sharing-header">
+                  <h3><i class='bx bx-bar-chart-alt'></i> Anonymous Analytics</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="anonymous-analytics" checked>
+                    <label for="anonymous-analytics" class="slider"></label>
+                  </div>
+                </div>
+                <p>Contribute anonymized data to help improve fragrance industry insights and trends analysis.</p>
+              </div>
+
+              <div class="sharing-option">
+                <div class="sharing-header">
+                  <h3><i class='bx bx-star'></i> Brand Feedback</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="brand-feedback">
+                    <label for="brand-feedback" class="slider"></label>
+                  </div>
+                </div>
+                <p>Share your product reviews and preferences with fragrance brands to help improve their products.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="legal-section">
+            <h2>Account Data Management</h2>
+            <p class="section-description">Manage your personal data and account information.</p>
+            
+            <div class="data-management-options">
+              <div class="management-option">
+                <h3><i class='bx bx-download'></i> Download Your Data</h3>
+                <p>Request a copy of all personal information we have collected about you.</p>
+                <button class="preference-btn secondary">Request Data Export</button>
+              </div>
+
+              <div class="management-option">
+                <h3><i class='bx bx-edit'></i> Update Information</h3>
+                <p>Review and update your personal information, preferences, and account settings.</p>
+                <button class="preference-btn secondary">Manage Account</button>
+              </div>
+
+              <div class="management-option">
+                <h3><i class='bx bx-trash'></i> Delete Account</h3>
+                <p>Permanently delete your account and all associated data. This action cannot be undone.</p>
+                <button class="preference-btn danger">Delete Account</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="legal-section">
+            <h2>Third-Party Services</h2>
+            <p class="section-description">Manage connections with external services and social media platforms.</p>
+            
+            <div class="third-party-services">
+              <div class="service-option">
+                <div class="service-header">
+                  <h3><i class='bx bxl-google'></i> Google Services</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="google-services">
+                    <label for="google-services" class="slider"></label>
+                  </div>
+                </div>
+                <p>Enable Google Analytics, Google Ads, and other Google services for enhanced functionality.</p>
+              </div>
+
+              <div class="service-option">
+                <div class="service-header">
+                  <h3><i class='bx bxl-facebook'></i> Social Media Integration</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="social-media">
+                    <label for="social-media" class="slider"></label>
+                  </div>
+                </div>
+                <p>Allow social media login options and sharing features on our website.</p>
+              </div>
+
+              <div class="service-option">
+                <div class="service-header">
+                  <h3><i class='bx bx-chat'></i> Customer Support Tools</h3>
+                  <div class="toggle-switch">
+                    <input type="checkbox" id="support-tools" checked>
+                    <label for="support-tools" class="slider"></label>
+                  </div>
+                </div>
+                <p>Enable live chat, support widgets, and customer service tools for better assistance.</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="preferences-footer">
+            <div class="save-preferences">
+              <button class="preference-btn primary" id="savePreferences">Save All Preferences</button>
+              <p class="save-status" id="saveStatus">Changes are saved automatically</p>
+            </div>
+            
+            <div class="preference-links">
+              <a href="privacy-policy.html">Privacy Policy</a>
+              <a href="terms-of-service.html">Terms of Service</a>
+              <a href="#contact">Contact Support</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="timescale-footer">
+      <div class="footer-container">
+
+        <!-- Main Footer Grid -->
+        <div class="footer-grid">
+
+          <!-- Brand Section -->
+          <div class="footer-brand-section">
+            <div class="footer-logo">
+              <div class="logo-icon">
+                <i class='bx bx-diamond'></i>
+              </div>
+              <span class="logo-text">Scentorium</span>
+            </div>
+          </div>
+
+          <!-- Products Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Collections</h3>
+            <ul class="footer-links">
+              <li><a href="#">Men's Fragrances</a></li>
+              <li><a href="#">Women's Fragrances</a></li>
+              <li><a href="#">Unisex Scents</a></li>
+              <li><a href="#">Niche & Artisan</a></li>
+              <li><a href="#">Limited Editions</a></li>
+              <li><a href="#">Travel Sizes</a></li>
+            </ul>
+          </div>
+
+          <!-- Learn Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Discover</h3>
+            <ul class="footer-links">
+              <li><a href="#">Fragrance Guide</a></li>
+              <li><a href="#">Scent Notes</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Care Instructions</a></li>
+              <li><a href="#">Reviews</a></li>
+              <li><a href="#">New Releases</a></li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Company</h3>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Section -->
+          <div class="footer-newsletter-section">
+            <h4 class="newsletter-title">Subscribe to the Scentorium Newsletter</h4>
+            <form class="newsletter-form" id="footerNewsletterForm">
+              <input 
+                type="email" 
+                placeholder="Your email" 
+                required 
+                id="footerNewsletterEmail"
+                class="newsletter-input"
+              >
+              <button type="submit" class="newsletter-button">Subscribe</button>
+            </form>
+            <p class="newsletter-disclaimer">
+              By submitting, you acknowledge Scentorium's <a href="#">Privacy Policy</a>
+            </p>
+
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+              <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+              <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+              <a href="#" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+              <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Payment Methods Section -->
+        <div class="footer-payment-methods">
+          <div class="payment-section">
+            <h4 class="payment-title">Secure Payment Methods</h4>
+            <div class="payment-icons-grid">
+              <div class="payment-item">
+                <i class='bx bxl-visa'></i>
+                <span>Visa</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-mastercard'></i>
+                <span>Mastercard</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-paypal'></i>
+                <span>PayPal</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bx-credit-card'></i>
+                <span>Amex</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-apple'></i>
+                <span>Apple Pay</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-google'></i>
+                <span>Google Pay</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="security-section">
+            <div class="security-badge">
+              <i class='bx bx-shield-check'></i>
+              <span>SSL Secured</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-lock-alt'></i>
+              <span>Privacy Protected</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-badge-check'></i>
+              <span>100% Authentic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 Scentorium Inc. All rights reserved.</p>
+          </div>
+          <div class="footer-legal-links">
+            <a href="privacy-preferences.html">Privacy preferences</a>
+            <a href="shipping-policy.html">Shipping</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="privacy-preferences.js"></script>
+  </body>
+</html>

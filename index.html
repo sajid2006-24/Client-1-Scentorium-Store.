@@ -1,0 +1,1457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Scentorium - The Ultra Fragrance</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Boxicons CSS -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- Preload hero images for faster loading -->
+    <link rel="preload" href="1.png" as="image" />
+    <link rel="preload" href="2.png" as="image" />
+
+  </head>
+  <body>
+   <!-- Promotional Brand Marquee -->
+    <div class="promo-brand-marquee">
+      <div class="marquee-wrapper">
+        <div class="marquee-track" id="promoBrandTrack">
+          <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+          <span class="promo-item">✨ New DIOR Collection Available Now</span>
+          <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+          <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+          <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+          <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+          <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+          <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+          <span class="promo-item">✨ New DIOR Collection Available Now</span>
+          <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+          <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+          <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+          <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+          <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+          <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <header class="header">
+      <!-- Desktop Header (shown on desktop) -->
+      <div class="desktop-header">
+        <h1>Scentorium</h1>
+        <nav class="nav2-links">
+          <div class="search-container">
+            <form class="search-form" action="/search" method="GET">
+              <input type="text" name="q" placeholder="Search...">
+              <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+            </form>
+          </div>
+
+          <ul>
+            <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+            <li>
+              <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+                <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+                <span class="wishlist-count" id="wishlistCount">0</span>
+              </a>
+            </li>
+            <li>
+              <a href="checkout.html" id="cartTrigger" style="position: relative;">
+                <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+                <span class="cart-count" id="cartCount" style="display: none;">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Mobile Header (shown on mobile) -->
+      <div class="header-top-row">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+          <i class='bx bx-menu'></i>
+        </button>
+        <h1 >Scentorium</h1>
+        <nav class="nav2-links">
+          <ul>
+            <li><a href="#account" id="accountTriggerMobile"><i class='bx bx-user' style='color:#003825;'></i></a></li>
+            <li>
+              <a href="#wishlist" id="wishlistTriggerMobile" style="position: relative;">
+                <i class='bx bx-heart' style='color:#003825;'></i>
+                <span class="wishlist-count" id="wishlistCountMobile">0</span>
+              </a>
+            </li>
+            <li>
+              <a href="checkout.html" id="cartTriggerMobile" style="position: relative;">
+                <i class='bx bx-shopping-bag' style='color:#003825;'></i>
+                <span class="cart-count" id="cartCountMobile" style="display: none;">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Mobile Search (shown on mobile below the top row) -->
+      <div class="mobile-search">
+        <form class="search-form" action="/search" method="GET">
+          <input type="text" name="q" placeholder="Search fragrances...">
+          <button type="submit"><i class='bx bx-search-alt'></i></button>
+        </form>
+        <div class="mobile-search-results" style="display: none;"></div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <h3>Menu</h3>
+        <button class="mobile-menu-close" id="mobileMenuClose">
+          <i class='bx bx-x'></i>
+        </button>
+      </div>
+      <nav class="mobile-menu-nav">
+        <ul>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="brands">
+              <span>Shop By Brand</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="brands-dropdown">
+              <a href="catalog.html?brand=dior">Dior</a>
+              <a href="catalog.html?brand=chanel">Chanel</a>
+              <a href="catalog.html?brand=versace">Versace</a>
+              <a href="catalog.html?brand=gucci">Gucci</a>
+              <a href="catalog.html?brand=calvin-klein">Calvin Klein</a>
+              <a href="catalog.html?brand=hugo-boss">Hugo Boss</a>
+              <a href="catalog.html">View All Brands</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="men">
+              <span>Men</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="men-dropdown">
+              <a href="catalog.html?category=men&filter=new">New Arrivals</a>
+              <a href="catalog.html?category=men&filter=bestsellers">Bestsellers</a>
+              <a href="catalog.html?category=men&filter=edt">Eau de Toilette</a>
+              <a href="catalog.html?category=men&filter=edp">Eau de Parfum</a>
+              <a href="catalog.html?category=men&filter=luxury">Luxury Collection</a>
+              <a href="catalog.html?category=men">Shop All Men's</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="women">
+              <span>Women</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="women-dropdown">
+              <a href="catalog.html?category=women&filter=new">New Arrivals</a>
+              <a href="catalog.html?category=women&filter=bestsellers">Bestsellers</a>
+              <a href="catalog.html?category=women&filter=floral">Floral Bliss</a>
+              <a href="catalog.html?category=women&filter=oriental">Oriental Essence</a>
+              <a href="catalog.html?category=women&filter=luxury">Luxury Collection</a>
+              <a href="catalog.html?category=women">Shop All Women's</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="unisex">
+              <span>Unisex</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="unisex-dropdown">
+              <a href="catalog.html?category=unisex&filter=fresh">Fresh & Crisp</a>
+              <a href="catalog.html?category=unisex&filter=woody">Woody Elegance</a>
+              <a href="catalog.html?category=unisex&filter=gourmand">Sweet Gourmand</a>
+              <a href="catalog.html?category=unisex&filter=limited">Limited Editions</a>
+              <a href="catalog.html?category=unisex">Shop All Unisex</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="gifts">
+              <span>Gift Sets</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="gifts-dropdown">
+              <a href="catalog.html?category=gift-sets&filter=him">For Him</a>
+              <a href="catalog.html?category=gift-sets&filter=her">For Her</a>
+              <a href="catalog.html?category=gift-sets&filter=unisex">Unisex</a>
+              <a href="catalog.html?category=gift-sets&filter=luxury">Luxury Gift Boxes</a>
+              <a href="catalog.html?category=gift-sets&filter=travel">Travel Minis</a>
+              <a href="catalog.html?category=gift-sets">All Gift Sets</a>
+            </div>
+          </li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#sale" style="color: #dc2626; font-weight: 600;">Sale</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Separate full-width nav -->
+    <nav class="nav1-links">
+      <ul>
+        <li class="nav-item dropdown">
+          <a href="catalog.html" class="nav-link">Shop By Brand <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Popular Brands</h4>
+              <a href="catalog.html?brand=dior" class="dropdown-link">Dior</a>
+              <a href="catalog.html?brand=chanel" class="dropdown-link">Chanel</a>
+              <a href="catalog.html?brand=versace" class="dropdown-link">Versace</a>
+              <a href="catalog.html?brand=gucci" class="dropdown-link">Gucci</a>
+              <a href="catalog.html?brand=calvin-klein" class="dropdown-link">Calvin Klein</a>
+              <a href="catalog.html?brand=hugo-boss" class="dropdown-link">Hugo Boss</a>
+              <a href="catalog.html" class="dropdown-link view-all">View All Brands</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=men" class="nav-link">Men <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Men's Fragrances</h4>
+              <a href="catalog.html?category=men&filter=new" class="dropdown-link">New Arrivals</a>
+              <a href="catalog.html?category=men&filter=bestsellers" class="dropdown-link">Bestsellers</a>
+              <a href="catalog.html?category=men&filter=edt" class="dropdown-link">Eau de Toilette</a>
+              <a href="catalog.html?category=men&filter=edp" class="dropdown-link">Eau de Parfum</a>
+              <a href="catalog.html?category=men&filter=luxury" class="dropdown-link">Luxury Collection</a>
+              <a href="catalog.html?category=men" class="dropdown-link view-all">Shop All Men's</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=women" class="nav-link">Women <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Women's Fragrances</h4>
+              <a href="catalog.html?category=women&filter=new" class="dropdown-link">New Arrivals</a>
+              <a href="catalog.html?category=women&filter=bestsellers" class="dropdown-link">Bestsellers</a>
+              <a href="catalog.html?category=women&filter=floral" class="dropdown-link">Floral Bliss</a>
+              <a href="catalog.html?category=women&filter=oriental" class="dropdown-link">Oriental Essence</a>
+              <a href="catalog.html?category=women&filter=luxury" class="dropdown-link">Luxury Collection</a>
+              <a href="catalog.html?category=women" class="dropdown-link view-all">Shop All Women's</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=unisex" class="nav-link">Unisex <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Unisex Fragrances</h4>
+              <a href="catalog.html?category=unisex&filter=fresh" class="dropdown-link">Fresh & Crisp</a>
+              <a href="catalog.html?category=unisex&filter=woody" class="dropdown-link">Woody Elegance</a>
+              <a href="catalog.html?category=unisex&filter=gourmand" class="dropdown-link">Sweet Gourmand</a>
+              <a href="catalog.html?category=unisex&filter=limited" class="dropdown-link">Limited Editions</a>
+              <a href="catalog.html?category=unisex" class="dropdown-link view-all">Shop All Unisex</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=gift-sets" class="nav-link">Gift Sets <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Gift Collections</h4>
+              <a href="catalog.html?category=gift-sets&filter=him" class="dropdown-link">For Him</a>
+              <a href="catalog.html?category=gift-sets&filter=her" class="dropdown-link">For Her</a>
+              <a href="catalog.html?category=gift-sets&filter=unisex" class="dropdown-link">Unisex</a>
+              <a href="catalog.html?category=gift-sets&filter=luxury" class="dropdown-link">Luxury Gift Boxes</a>
+              <a href="catalog.html?category=gift-sets&filter=travel" class="dropdown-link">Travel Minis</a>
+              <a href="catalog.html?category=gift-sets" class="dropdown-link view-all">All Gift Sets</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a href="#about" class="nav-link">About us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="#sale" class="nav-link REDSALE">Sale</a></li>
+      </ul>
+    </nav>
+
+    <div class="promo-bar">
+      Free shipping on orders over $50! Limited time only.
+    </div>
+    <!-- Hero Section with Slideshow -->
+    <section class="hero">
+      <div class="hero-slideshow" id="heroSlideshow">
+        <div class="slide active" data-bg="1.png">
+          <div class="hero-content">
+
+
+          </div>
+        </div>
+        <div class="slide" data-bg="2.png">
+          <div class="hero-content">
+
+
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+      <div class="category" onclick="window.location.href='catalog.html?category=men'">
+        <img src="make a armaf brand scent bottle (4).jpg" alt="Men's Fragrances">
+        <h3>MEN'S FRAGRANCES</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=women'">
+        <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (1).jpg" alt="Women's Fragrances">
+        <h3>WOMEN'S FRAGRANCES</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=unisex'">
+        <img src="make real armaf brand scent bottle (3).jpg" alt="Unisex Fragrances">
+        <h3>UNISEX SCENTS</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=niche'">
+        <img src="make a armaf brand scent bottle (5).jpg" alt="Niche Fragrances">
+        <h3>NICHE & ARTISAN</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=gift-sets'">
+        <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (2).jpg" alt="Gift Sets">
+        <h3>GIFT SETS</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=travel'">
+        <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (7).jpg" alt="Travel Sizes">
+        <h3>TRAVEL SIZES</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=luxury'">
+        <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (8).jpg" alt="Luxury Collection">
+        <h3>LUXURY COLLECTION</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=limited'">
+        <img src="noir.png" alt="Limited Editions">
+        <h3>LIMITED EDITIONS</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=bestsellers'">
+        <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (6).jpg" alt="Best Sellers">
+        <h3>BEST SELLERS</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=new'">
+        <img src="make real armaf brand scent bottle (3).jpg" alt="New Arrivals">
+        <h3>NEW ARRIVALS</h3>
+      </div>
+      <div class="category" onclick="window.location.href='catalog.html?category=samples'">
+        <img src="make a armaf brand scent bottle (4).jpg" alt="Sample Sets">
+        <h3>SAMPLE SETS</h3>
+      </div>
+      <!-- Sale category -->
+      <div class="category sale" onclick="window.location.href='catalog.html?category=sale'">
+        <h3>SALE</h3>
+      </div>
+    </section>
+
+    <!-- Scentorium Luxury Trust Badges Section -->
+    <section class="trust-badges">
+      <div class="trust-container">
+        <div class="trust-item">
+          <i class='bx bx-certification'></i>
+          <div class="trust-content">
+            <h4>Maison Authenticity</h4>
+            <p>Direct partnerships with luxury perfume houses</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class='bx bx-diamond'></i>
+          <div class="trust-content">
+            <h4>Curated Excellence</h4>
+            <p>Hand-selected by fragrance connoisseurs</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class='bx bx-package'></i>
+          <div class="trust-content">
+            <h4>Luxury Packaging</h4>
+            <p>Temperature-controlled preservation & delivery</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class='bx bx-award'></i>
+          <div class="trust-content">
+            <h4>Fragrance Expertise</h4>
+            <p>Professional scent consultation available</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <i class='bx bx-shield-check'></i>
+          <div class="trust-content">
+            <h4>Lifetime Guarantee</h4>
+            <p>Scentorium authenticity promise & protection</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Products Section -->
+    <section class="popular-products">
+      <div class="popular-container">
+        <div class="popular-header">
+          <div class="popular-badge">
+            <span>Only Organic Products</span>
+          </div>
+          <div class="popular-title-row">
+            <h2 class="popular-title">Popular Products</h2>
+            <div class="popular-nav">
+              <button class="nav-arrow prev" id="popularPrev">
+                <i class='bx bx-chevron-left'></i>
+              </button>
+              <button class="nav-arrow next" id="popularNext">
+                <i class='bx bx-chevron-right'></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="popular-grid" id="popularGrid">
+          <!-- Product 1: Garlic China -->
+          <div class="popular-card">
+            <div class="discount-badge green">19% Off</div>
+            <div class="product-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (1).jpg" alt="Garlic China">
+            </div>
+            <div class="countdown-timer">
+              <div class="timer-item">
+                <span class="timer-value" data-days>02</span>
+                <span class="timer-label">Days</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-hours>15</span>
+                <span class="timer-label">Hours</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-minutes>30</span>
+                <span class="timer-label">Min</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-seconds>45</span>
+                <span class="timer-label">Sec</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Garlic China</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                </div>
+                <span class="rating-count">(1)</span>
+              </div>
+              <div class="price-info">
+                <span class="current-price">$20.24</span>
+                <span class="original-price">$25.00</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart-btn">Add To Cart</button>
+                <button class="wishlist-btn" title="Add to wishlist">
+                  <i class='bx bx-heart'></i>
+                </button>
+                <button class="view-btn" title="Quick view">
+                  <i class='bx bx-show'></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2: Red Pepper -->
+          <div class="popular-card">
+            <div class="discount-badge green">24% Off</div>
+            <div class="product-image">
+              <img src="make a armaf brand scent bottle (4).jpg" alt="Red Pepper">
+            </div>
+            <div class="countdown-timer">
+              <div class="timer-item">
+                <span class="timer-value" data-days>01</span>
+                <span class="timer-label">Days</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-hours>08</span>
+                <span class="timer-label">Hours</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-minutes>22</span>
+                <span class="timer-label">Min</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-seconds>18</span>
+                <span class="timer-label">Sec</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Red Pepper</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bx-star'></i>
+                </div>
+                <span class="rating-count">(2)</span>
+              </div>
+              <div class="price-info">
+                <span class="current-price">$30.36</span>
+                <span class="original-price">$40.00</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart-btn">Add To Cart</button>
+                <button class="wishlist-btn" title="Add to wishlist">
+                  <i class='bx bx-heart'></i>
+                </button>
+                <button class="view-btn" title="Quick view">
+                  <i class='bx bx-show'></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3: Potato -->
+          <div class="popular-card">
+            <div class="product-image">
+              <img src="make real armaf brand scent bottle (3).jpg" alt="Potato">
+            </div>
+            <div class="countdown-timer">
+              <div class="timer-item">
+                <span class="timer-value" data-days>03</span>
+                <span class="timer-label">Days</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-hours>12</span>
+                <span class="timer-label">Hours</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-minutes>45</span>
+                <span class="timer-label">Min</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-seconds>20</span>
+                <span class="timer-label">Sec</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Potato</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                </div>
+                <span class="rating-count">(3)</span>
+              </div>
+              <div class="price-info">
+                <span class="current-price">$25.00</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart-btn">Add To Cart</button>
+                <button class="wishlist-btn" title="Add to wishlist">
+                  <i class='bx bx-heart'></i>
+                </button>
+                <button class="view-btn" title="Quick view">
+                  <i class='bx bx-show'></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4: Lotus Seeds -->
+          <div class="popular-card">
+            <div class="product-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Lotus Seeds">
+            </div>
+            <div class="countdown-timer">
+              <div class="timer-item">
+                <span class="timer-value" data-days>00</span>
+                <span class="timer-label">Days</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-hours>23</span>
+                <span class="timer-label">Hours</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-minutes>59</span>
+                <span class="timer-label">Min</span>
+              </div>
+              <div class="timer-item">
+                <span class="timer-value" data-seconds>30</span>
+                <span class="timer-label">Sec</span>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Lotus Seeds</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                  <i class='bx bxs-star'></i>
+                </div>
+                <span class="rating-count">(1)</span>
+              </div>
+              <div class="price-info">
+                <span class="current-price">$60.00</span>
+              </div>
+              <div class="product-actions">
+                <button class="add-to-cart-btn">Add To Cart</button>
+                <button class="wishlist-btn" title="Add to wishlist">
+                  <i class='bx bx-heart'></i>
+                </button>
+                <button class="view-btn" title="Quick view">
+                  <i class='bx bx-show'></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category Section -->
+    <section class="category-section">
+      <div class="category-container">
+        <h2 class="category-title">Shop by Category</h2>
+        <div class="category-grid">
+
+          <div class="category-card" onclick="window.location.href='catalog.html?category=signature'">
+            <div class="category-image">
+              <img src="make real armaf brand scent bottle (3).jpg" alt="Signature Collection">
+              <div class="category-overlay">
+                <div class="category-badge">Up to 65% OFF</div>
+                <div class="category-content">
+                  <h3>Signature Collection</h3>
+                  <p>Premium Designer Fragrances</p>
+                  <span class="browse-link">Browse Collection →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="category-card" onclick="window.location.href='catalog.html?category=women'">
+            <div class="category-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (2).jpg" alt="Women's Fragrances">
+              <div class="category-overlay">
+                <div class="category-badge new">NEW ARRIVALS</div>
+                <div class="category-content">
+                  <h3>Women's Fragrances</h3>
+                  <p>Chanel, Dior, Gucci & More</p>
+                  <span class="browse-link">Explore Collection →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="category-card" onclick="window.location.href='catalog.html?category=men'">
+            <div class="category-image">
+              <img src="make a armaf brand scent bottle (4).jpg" alt="Men's Fragrances">
+              <div class="category-overlay">
+                <div class="category-badge trending">TRENDING</div>
+                <div class="category-content">
+                  <h3>Men's Fragrances</h3>
+                  <p>1000+ Premium Options</p>
+                  <span class="browse-link">Discover Collection →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="category-card" onclick="window.location.href='catalog.html?category=luxury'">
+            <div class="category-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (6).jpg" alt="Luxury Collection">
+              <div class="category-overlay">
+                <div class="category-badge sale">30% OFF</div>
+                <div class="category-content">
+                  <h3>Luxury Collection</h3>
+                  <p>Exclusive High-End Fragrances</p>
+                  <span class="browse-link">Shop Luxury →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- Scentorium Premium Promise Section -->
+    <section class="scentorium-promise">
+      <div class="promise-container">
+        <div class="promise-badge-wrapper">
+          <div class="promise-badge">
+            <div class="badge-icon">
+              <i class='bx bx-certification'></i>
+            </div>
+            <div class="badge-content">
+              <span class="badge-title">SCENTORIUM</span>
+              <span class="badge-subtitle">PREMIUM PROMISE</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="promise-main">
+          <h2 class="promise-headline">Your Fragrance Journey. Our Guarantee.</h2>
+          <div class="promise-stats">
+            <div class="stat-badge">
+              <div class="stat-stars">
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+                <i class='bx bxs-star'></i>
+              </div>
+              <span class="stat-text">30,000+ verified reviews</span>
+            </div>
+            <div class="stat-divider">|</div>
+            <div class="stat-badge">
+              <span class="stat-text">Over 750,000 scents delivered</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="promise-grid">
+          <div class="promise-card">
+            <div class="card-icon genuine">
+              <i class='bx bx-award'></i>
+            </div>
+            <h3 class="card-title">Genuine Origins</h3>
+            <p class="card-description">
+              Every fragrance sourced directly from authorized perfume houses and verified distributors worldwide.
+            </p>
+            <div class="card-footer">
+              <a href="#" class="card-link">Verification Process</a>
+            </div>
+          </div>
+
+          <div class="promise-card">
+            <div class="card-icon protection">
+              <i class='bx bx-shield-alt-2'></i>
+            </div>
+            <h3 class="card-title">Purchase Protection</h3>
+            <p class="card-description">
+              Scentorium protection plan activated on every order. Complete confidence in your fragrance investment.
+            </p>
+            <div class="card-footer">
+              <a href="#" class="card-link">Protection Details</a>
+            </div>
+          </div>
+
+          <div class="promise-card">
+            <div class="card-icon returns">
+              <i class='bx bx-refresh'></i>
+            </div>
+            <h3 class="card-title">Hassle-Free Exchange</h3>
+            <p class="card-description">
+              Changed your mind? Easy 30-day exchange policy for unopened fragrances with full value protection.
+            </p>
+            <div class="card-footer">
+              <a href="#" class="card-link">Exchange Policy</a>
+            </div>
+          </div>
+
+          <div class="promise-card">
+            <div class="card-icon pricing">
+              <i class='bx bx-dollar-circle'></i>
+            </div>
+            <h3 class="card-title">Best Price Guarantee</h3>
+            <p class="card-description">
+              Best prices on authentic luxury fragrances. We guarantee exceptional value for premium scents.
+            </p>
+            <div class="card-footer">
+              <a href="#" class="card-link">Price Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift Collection Section -->
+    <section class="gift-collection">
+      <div class="gift-container">
+
+        <!-- Section Header -->
+        <div class="gift-section-header">
+          <div class="gift-badge">
+            <i class='bx bx-gift'></i>
+            <span>Curated Collections</span>
+          </div>
+          <h2 class="gift-section-title">Perfect Gift Collections</h2>
+          <p class="gift-section-subtitle">Thoughtfully curated fragrance sets for every special occasion</p>
+        </div>
+
+        <!-- Gift Collections Grid -->
+        <div class="gift-collections-grid">
+
+          <!-- For Her Collection -->
+          <div class="gift-collection-card her-collection" data-product="gift-for-her">
+            <div class="gift-category-badge">For Her</div>
+            <div class="gift-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (1).jpg" alt="Elegant Essentials Gift Set">
+            </div>
+            <div class="gift-card-content">
+              <h3 class="gift-collection-title">Elegant Essentials Gift Set</h3>
+              <p class="gift-collection-description">A sophisticated selection of feminine fragrances including Chanel No.5, Miss Dior, and YSL Black Opium in a luxury gift box</p>
+              <div class="gift-pricing">
+                <div class="gift-discount">26% OFF</div>
+                <div class="gift-original-price">$340.00</div>
+                <div class="gift-sale-price">$249.99 gift set</div>
+                <div class="gift-savings">$90.01 savings</div>
+              </div>
+              <div class="gift-card-actions">
+                <button class="gift-add-to-cart">Add to Cart</button>
+                <button class="gift-buy-now">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- For Him Collection -->
+          <div class="gift-collection-card him-collection" data-product="gift-for-him">
+            <div class="gift-category-badge">For Him</div>
+            <div class="gift-image">
+              <img src="make a armaf brand scent bottle (4).jpg" alt="Signature Scents Collection">
+            </div>
+            <div class="gift-card-content">
+              <h3 class="gift-collection-title">Signature Scents Collection</h3>
+              <p class="gift-collection-description">A powerful collection of masculine fragrances featuring Tom Ford Oud Wood, Creed Aventus, and Dior Sauvage</p>
+              <div class="gift-pricing">
+                <div class="gift-discount">24% OFF</div>
+                <div class="gift-original-price">$380.00</div>
+                <div class="gift-sale-price">$289.99 gift set</div>
+                <div class="gift-savings">$90.01 savings</div>
+              </div>
+              <div class="gift-card-actions">
+                <button class="gift-add-to-cart">Add to Cart</button>
+                <button class="gift-buy-now">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Travel Collection -->
+          <div class="gift-collection-card travel-collection" data-product="gift-travel-set">
+            <div class="gift-category-badge">Travel Set</div>
+            <div class="gift-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (6).jpg" alt="Jet Setter's Choice">
+            </div>
+            <div class="gift-card-content">
+              <h3 class="gift-collection-title">Jet Setter's Choice</h3>
+              <p class="gift-collection-description">Perfect travel-sized collection with 5 bestselling fragrances in TSA-approved bottles with travel pouch</p>
+              <div class="gift-pricing">
+                <div class="gift-discount">28% OFF</div>
+                <div class="gift-original-price">$180.00</div>
+                <div class="gift-sale-price">$129.99 travel set</div>
+                <div class="gift-savings">$50.01 savings</div>
+              </div>
+              <div class="gift-card-actions">
+                <button class="gift-add-to-cart">Add to Cart</button>
+                <button class="gift-buy-now">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Anniversary Collection -->
+          <div class="gift-collection-card anniversary-collection" data-product="gift-anniversary">
+            <div class="gift-category-badge">Anniversary</div>
+            <div class="gift-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany baby pink flower__make single one (2).jpg" alt="Romance & Luxury">
+            </div>
+            <div class="gift-card-content">
+              <h3 class="gift-collection-title">Romance & Luxury</h3>
+              <p class="gift-collection-description">An intimate collection of romantic fragrances perfect for celebrating special moments together in limited edition packaging</p>
+              <div class="gift-pricing">
+                <div class="gift-discount">17% OFF</div>
+                <div class="gift-original-price">$420.00</div>
+                <div class="gift-sale-price">$349.99 couple set</div>
+                <div class="gift-savings">$70.01 savings</div>
+              </div>
+              <div class="gift-card-actions">
+                <button class="gift-add-to-cart">Add to Cart</button>
+                <button class="gift-buy-now">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Limited Edition Collection -->
+          <div class="gift-collection-card limited-collection" data-product="gift-limited-edition">
+            <div class="gift-category-badge">Limited Edition</div>
+            <div class="gift-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Collector's Edition">
+            </div>
+            <div class="gift-card-content">
+              <h3 class="gift-collection-title">Collector's Edition</h3>
+              <p class="gift-collection-description">Rare and exclusive fragrances in a premium collector's case with numbered authentication certificate</p>
+              <div class="gift-pricing">
+                <div class="gift-discount">25% OFF</div>
+                <div class="gift-original-price">$599.00</div>
+                <div class="gift-sale-price">$449.99 collector set</div>
+                <div class="gift-savings">$149.01 savings</div>
+              </div>
+              <div class="gift-card-actions">
+                <button class="gift-add-to-cart">Add to Cart</button>
+                <button class="gift-buy-now">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Gift Services -->
+        <div class="gift-services">
+          <div class="service-item">
+            <div class="service-icon">
+              <i class='bx bx-package'></i>
+            </div>
+            <div class="service-content">
+              <h4>Free Gift Wrapping</h4>
+              <p>Beautiful luxury packaging included with every gift collection</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">
+              <i class='bx bx-edit'></i>
+            </div>
+            <div class="service-content">
+              <h4>Personal Message</h4>
+              <p>Add a heartfelt note with your gift at no extra cost</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">
+              <i class='bx bx-time'></i>
+            </div>
+            <div class="service-content">
+              <h4>Express Delivery</h4>
+              <p>Same-day delivery available for last-minute gifts</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <div class="service-icon">
+              <i class='bx bx-shield-check'></i>
+            </div>
+            <div class="service-content">
+              <h4>100% Satisfaction</h4>
+              <p>Love it or return it within 30 days, no questions asked</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- Unified Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="unified-sidebar" id="unifiedSidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-tabs">
+          <button class="sidebar-tab" data-tab="account" id="accountTab">
+            <i class='bx bx-user'></i>
+            <span>Account</span>
+          </button>
+          <button class="sidebar-tab" data-tab="wishlist" id="wishlistTab">
+            <i class='bx bx-heart'></i>
+            <span>Wishlist</span>
+            <span class="tab-count" id="wishlistTabCount">0</span>
+          </button>
+          <button class="sidebar-tab active" data-tab="cart" id="cartTab">
+            <i class='bx bx-shopping-bag'></i>
+            <span>Cart</span>
+            <span class="tab-count" id="cartTabCount">0</span>
+          </button>
+        </div>
+        <button class="sidebar-close" id="sidebarClose">
+          <i class='bx bx-x'></i>
+        </button>
+      </div>
+
+      <div class="sidebar-body">
+        <!-- Account Content -->
+        <div class="sidebar-content" id="accountContent" style="display: none;">
+          <div class="auth-forms" id="authForms">
+            <!-- Login Form -->
+            <div class="auth-form" id="loginForm">
+              <h3>Sign In</h3>
+              <form id="loginFormEl">
+                <div class="form-group">
+                  <label for="loginEmail">Email</label>
+                  <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                  <label for="loginPassword">Password</label>
+                  <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="auth-submit-btn">Sign In</button>
+              </form>
+              <button type="button" class="auth-toggle-btn" onclick="toggleAuthForm()">
+                Don't have an account? Sign up
+              </button>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-form" id="registerForm" style="display: none;">
+              <h3>Create Account</h3>
+              <form id="registerFormEl">
+                <div class="form-group">
+                  <label for="registerName">Full Name</label>
+                  <input type="text" id="registerName" required>
+                </div>
+                <div class="form-group">
+                  <label for="registerEmail">Email</label>
+                  <input type="email" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                  <label for="registerPassword">Password</label>
+                  <input type="password" id="registerPassword" required>
+                </div>
+                <button type="submit" class="auth-submit-btn">Create Account</button>
+              </form>
+              <button type="button" class="auth-toggle-btn" onclick="toggleAuthForm()">
+                Already have an account? Sign in
+              </button>
+            </div>
+          </div>
+
+          <!-- User Profile (shown when logged in) -->
+          <div class="user-profile" id="userProfile" style="display: none;">
+            <div class="user-greeting">
+              <h3 id="userWelcome">Welcome back!</h3>
+            </div>
+            <div class="account-actions">
+              <button class="account-action-btn">
+                <i class='bx bx-package'></i>
+                My Orders
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-user-circle'></i>
+                Profile Settings
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-map'></i>
+                Addresses
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-credit-card'></i>
+                Payment Methods
+              </button>
+              <button class="account-action-btn logout-btn" onclick="logout()">
+                <i class='bx bx-log-out'></i>
+                Sign Out
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wishlist Content -->
+        <div class="sidebar-content" id="wishlistContent" style="display: none;">
+          <div class="wishlist-items" id="wishlistItems">
+            <div class="empty-wishlist" id="emptyWishlist">
+              <i class='bx bx-heart'></i>
+              <h3>Your wishlist is empty</h3>
+              <p>Save items you love for later. Start exploring and add some products!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart Content -->
+        <div class="sidebar-content active" id="cartContent">
+          <div class="cart-items-list" id="cartItemsList">
+            <div class="cart-empty-state" id="cartEmptyState">
+              <div class="empty-bag-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7.5 7.5C7.5 5.01472 9.51472 3 12 3C14.4853 3 16.5 5.01472 16.5 7.5V8.5H19C19.5523 8.5 20 8.94772 20 9.5V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V9.5C4 8.94772 4.44772 8.5 5 8.5H7.5V7.5Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="9" cy="14" r="0.5" fill="currentColor"/>
+                  <circle cx="15" cy="14" r="0.5" fill="currentColor"/>
+                  <path d="M9 16.5C9.91667 17.1667 11.0833 17.1667 12 16.5C12.9167 17.1667 14.0833 17.1667 15 16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Your shopping bag is empty</h3>
+              <p>You have no items in your shopping bag. Let's go buy something!</p>
+              <button class="continue-shopping-btn" id="continueShopping">
+                Continue Shopping
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer" id="sidebarFooter">
+        <!-- Cart Footer -->
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+          <div class="cart-total-section">
+            <div class="cart-subtotal">
+              <span>Subtotal:</span>
+              <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-total-final">
+              <span>Total:</span>
+              <span id="cartSidebarTotal">$0.00</span>
+            </div>
+          </div>
+          <button class="cart-checkout-btn" id="cartSidebarCheckout">
+            <i class='bx bx-lock'></i>
+            Secure Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- Trending Section -->
+    <section class="trending-section">
+      <div class="trending-container">
+
+        <!-- Section Header -->
+        <div class="trending-header">
+          <h2 class="trending-title">Trending Now</h2>
+          <p class="trending-subtitle">Discover the most popular fragrances loved by our customers</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="trending-filter-tabs">
+          <button class="filter-tab active" data-filter="all">All Fragrances</button>
+          <button class="filter-tab" data-filter="chanel">Chanel</button>
+          <button class="filter-tab" data-filter="dior">Dior</button>
+          <button class="filter-tab" data-filter="tom-ford">Tom Ford</button>
+          <button class="filter-tab" data-filter="versace">Versace</button>
+          <button class="filter-tab" data-filter="scentorium">Scentorium</button>
+          <button class="filter-tab" data-filter="creed">Creed</button>
+          <button class="filter-tab" data-filter="ysl">Yves Saint Laurent</button>
+        </div>
+
+        <!-- Trending Items Grid -->
+        <div class="trending-grid">
+          <div class="trending-item" data-product-id="midnight-elegance" data-brand="scentorium" onclick="window.location.href='product.html?id=midnight-elegance'">
+            <div class="trending-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (6).jpg" alt="Midnight Elegance Eau de Parfum">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('midnight-elegance')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">SCENTORIUM</div>
+              <div class="trending-name">Midnight Elegance Eau de Parfum</div>
+              <div class="discount-percent">31% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$89.99</span>
+                <span class="trending-original-price">$129.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="ocean-breeze" data-brand="dior" onclick="window.location.href='product.html?id=ocean-breeze'">
+            <div class="trending-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (7).jpg" alt="Ocean Breeze Eau de Toilette">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('ocean-breeze')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">DIOR</div>
+              <div class="trending-name">Ocean Breeze Eau de Toilette</div>
+              <div class="discount-percent">24% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$67.99</span>
+                <span class="trending-original-price">$89.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="royal-oak" data-brand="tom-ford" onclick="window.location.href='product.html?id=royal-oak'">
+            <div class="trending-image">
+              <img src="make photo of scentorium perfume bottles 16_9 tiffany__make single one (8).jpg" alt="Royal Oak Cologne">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('royal-oak')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">TOM FORD</div>
+              <div class="trending-name">Royal Oak Cologne</div>
+              <div class="discount-percent">22% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$124.99</span>
+                <span class="trending-original-price">$159.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="noir-mystique" data-brand="chanel" onclick="window.location.href='product.html?id=noir-mystique'">
+            <div class="trending-image">
+              <img src="noir.png" alt="Noir Mystique Limited Edition">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('noir-mystique')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">CHANEL</div>
+              <div class="trending-name">Noir Mystique Limited Edition</div>
+              <div class="discount-percent">20% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$199.99</span>
+                <span class="trending-original-price">$249.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="golden-amber" data-brand="versace" onclick="window.location.href='product.html?id=golden-amber'">
+            <div class="trending-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Golden Amber Essence">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('golden-amber')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">VERSACE</div>
+              <div class="trending-name">Golden Amber Essence</div>
+              <div class="discount-percent">21% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$149.99</span>
+                <span class="trending-original-price">$189.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="golden-amber" data-brand="versace" onclick="window.location.href='product.html?id=golden-amber'">
+            <div class="trending-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Golden Amber Essence">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('golden-amber')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">VERSACE</div>
+              <div class="trending-name">Golden Amber Essence</div>
+              <div class="discount-percent">21% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$149.99</span>
+                <span class="trending-original-price">$189.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="golden-amber" data-brand="versace" onclick="window.location.href='product.html?id=golden-amber'">
+            <div class="trending-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Golden Amber Essence">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('golden-amber')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">VERSACE</div>
+              <div class="trending-name">Golden Amber Essence</div>
+              <div class="discount-percent">21% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$149.99</span>
+                <span class="trending-original-price">$189.99</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="trending-item" data-product-id="golden-amber" data-brand="versace" onclick="window.location.href='product.html?id=golden-amber'">
+            <div class="trending-image">
+              <img src="make a armaf brand scent bottle (5).jpg" alt="Golden Amber Essence">
+              <button class="wishlist-btn-trending" onclick="toggleWishlist('golden-amber')">
+                <i class='bx bx-heart'></i>
+              </button>
+            </div>
+            <div class="trending-content">
+              <div class="trending-brand">VERSACE</div>
+              <div class="trending-name">Golden Amber Essence</div>
+              <div class="discount-percent">21% OFF</div>
+              <div class="trending-pricing">
+                <span class="trending-price">$149.99</span>
+                <span class="trending-original-price">$189.99</span>
+              </div>
+            </div>
+          </div>
+
+
+
+        </div>
+
+        <!-- Collection Footer -->
+        <div class="trending-footer">
+          <div class="trending-note">
+            <span>Expertly curated fragrances from the world's most prestigious houses</span>
+          </div>
+          <a href="catalog.html" class="view-all-trending-btn">
+            <span>Explore Full Collection</span>
+            <i class='bx bx-right-arrow-alt'></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Scentorium Footer - Timescale Style -->
+    <footer class="timescale-footer">
+      <div class="footer-container">
+
+
+        <!-- Main Footer Grid -->
+        <div class="footer-grid">
+
+          <!-- Brand Section -->
+          <div class="footer-brand-section">
+            <div class="footer-logo">
+              <div class="logo-icon">
+                <i class='bx bx-diamond'></i>
+              </div>
+              <span class="logo-text">Scentorium</span>
+            </div>
+            <p class="brand-tagline">Crafting memorable moments through the art of fine fragrance</p>
+          </div>
+
+          <!-- Products Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Collections</h3>
+            <ul class="footer-links">
+              <li><a href="#">Men's Fragrances</a></li>
+              <li><a href="#">Women's Fragrances</a></li>
+              <li><a href="#">Unisex Scents</a></li>
+              <li><a href="#">Niche & Artisan</a></li>
+              <li><a href="#">Limited Editions</a></li>
+              <li><a href="#">Travel Sizes</a></li>
+            </ul>
+          </div>
+
+          <!-- Learn Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Discover</h3>
+            <ul class="footer-links">
+              <li><a href="#">Fragrance Guide</a></li>
+              <li><a href="#">Scent Notes</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Care Instructions</a></li>
+              <li><a href="#">Reviews</a></li>
+              <li><a href="#">New Releases</a></li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Company</h3>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Section -->
+          <div class="footer-newsletter-section">
+            <h4 class="newsletter-title">Subscribe to the Scentorium Newsletter</h4>
+            <form class="newsletter-form" id="footerNewsletterForm">
+              <input 
+                type="email" 
+                placeholder="Your email" 
+                required 
+                id="footerNewsletterEmail"
+                class="newsletter-input"
+              >
+              <button type="submit" class="newsletter-button">Subscribe</button>
+            </form>
+            <p class="newsletter-disclaimer">
+              By submitting, you acknowledge Scentorium's <a href="#">Privacy Policy</a>
+            </p>
+
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+              <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+              <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+              <a href="#" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+              <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Payment Methods Section -->
+        <div class="footer-payment-methods">
+          <div class="payment-section">
+            <h4 class="payment-title">Secure Payment Methods</h4>
+            <div class="payment-icons-grid">
+              <div class="payment-item">
+                <i class='bx bxl-visa'></i>
+                <span>Visa</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-mastercard'></i>
+                <span>Mastercard</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-paypal'></i>
+                <span>PayPal</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bx-credit-card'></i>
+                <span>Amex</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-apple'></i>
+                <span>Apple Pay</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-google'></i>
+                <span>Google Pay</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="security-section">
+            <div class="security-badge">
+              <i class='bx bx-shield-check'></i>
+              <span>SSL Secured</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-lock-alt'></i>
+              <span>Privacy Protected</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-badge-check'></i>
+              <span>100% Authentic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 Scentorium Inc. All rights reserved.</p>
+          </div>
+          <div class="footer-legal-links">
+            <a href="privacy-preferences.html">Privacy preferences</a>
+            <a href="shipping-policy.html">Shipping</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" title="Back to top">
+      <i class='bx bx-chevron-up'></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

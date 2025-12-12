@@ -1,0 +1,534 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard - Scentorium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin-panel.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="bar">
+        <div class="center">Premium Customer Portal</div>
+        <div class="right">
+            <span id="connectionStatus" class="status-indicator online">
+                <i class='bx bx-wifi'></i> Live
+            </span>
+        </div>
+    </div>
+
+    <header class="header">
+      <h1>Scentorium</h1>
+      <nav class="nav2-links">
+  <div class="search-container">
+    <form class="search-form" action="/search" method="GET">
+      <input type="text" name="q" placeholder="Search...">
+      <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+    </form>
+  </div>
+
+  <ul>
+    <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+    <li>
+      <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+        <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+        <span class="wishlist-count" id="wishlistCount">0</span>
+      </a>
+    </li>
+    <li>
+      <a href="checkout.html" id="cartTrigger" style="position: relative;">
+        <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+    </header>
+
+    <nav class="nav1-links">
+        <ul>
+            <li><a href="catalog.html">Shop By Brand</a></li>
+            <li><a href="#about">Christian Dior</a></li>
+            <li><a href="#contact">Creed</a></li>
+            <li><a href="index.html">Giorgio Arman</a></li>
+            <li><a href="#about">Dolce & Gabbana</a></li>
+            <li><a href="#contact">Givenchy</a></li>
+            <li><a href="index.html">Versace</a></li>
+            <li><a href="#about">Prada</a></li>
+            <li><a href="#contact">Burberry</a></li>
+            <li><a href="index.html">Guerlain</a></li>
+            <li><a href="#about">Hermes</a></li>
+            <li><a href="#sale" class="REDSALE">Sale</a></li>
+        </ul>
+    </nav>
+
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb-container">
+        <nav class="breadcrumb">
+            <ol>
+                <li><a href="index.html"><i class='bx bx-home'></i> Home</a></li>
+                <li><span>Customer Dashboard</span></li>
+            </ol>
+        </nav>
+    </div>
+
+    <main class="dashboard-container">
+        <!-- Real-time Dashboard Header -->
+        <div class="dashboard-header">
+            <div class="user-profile-section">
+                <div class="profile-avatar">
+                    <i class='bx bx-user'></i>
+                </div>
+                <div class="user-info">
+                    <h1 id="welcomeMessage">Welcome back!</h1>
+                    <p id="lastLoginTime">Last login: <span id="loginTime">Loading...</span></p>
+                    <div class="membership-tier">
+                        <span class="tier-badge" id="membershipTier">Silver Member</span>
+                        <div class="tier-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="tierProgress" style="width: 65%"></div>
+                            </div>
+                            <span class="progress-text" id="tierProgressText">$350 to Gold</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="live-stats-grid">
+                <div class="stat-card real-time" data-metric="orders">
+                    <div class="stat-icon">
+                        <i class='bx bx-package'></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-value" id="totalOrders">0</div>
+                        <div class="stat-label">Total Orders</div>
+                        <div class="stat-change positive" id="ordersChange">+0 this month</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card real-time" data-metric="savings">
+                    <div class="stat-icon">
+                        <i class='bx bx-dollar-circle'></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-value" id="totalSavings">$0</div>
+                        <div class="stat-label">Total Saved</div>
+                        <div class="stat-change positive" id="savingsChange">+$0 this year</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card real-time" data-metric="points">
+                    <div class="stat-icon">
+                        <i class='bx bx-gift'></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-value" id="rewardPoints">0</div>
+                        <div class="stat-label">Reward Points</div>
+                        <div class="stat-change positive" id="pointsChange">+0 available</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card real-time" data-metric="referrals">
+                    <div class="stat-icon">
+                        <i class='bx bx-group'></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-value" id="totalReferrals">0</div>
+                        <div class="stat-label">Referrals</div>
+                        <div class="stat-change positive" id="referralsChange">+0 active</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modern Tab Navigation -->
+        <div class="modern-nav-container">
+            <nav class="dashboard-nav">
+                <button class="nav-tab active" data-section="overview">
+                    <i class='bx bx-home-alt'></i>
+                    <span>Overview</span>
+                </button>
+                <button class="nav-tab" data-section="orders">
+                    <i class='bx bx-package'></i>
+                    <span>Orders</span>
+                    <span class="nav-badge" id="ordersBadge">0</span>
+                </button>
+                <button class="nav-tab" data-section="tracking">
+                    <i class='bx bx-map-pin'></i>
+                    <span>Tracking</span>
+                </button>
+                <button class="nav-tab" data-section="rewards">
+                    <i class='bx bx-gift'></i>
+                    <span>Rewards</span>
+                </button>
+                <button class="nav-tab" data-section="referrals">
+                    <i class='bx bx-group'></i>
+                    <span>Referrals</span>
+                </button>
+                <button class="nav-tab" data-section="profile">
+                    <i class='bx bx-user-circle'></i>
+                    <span>Profile</span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Dashboard Content Sections -->
+        <div class="dashboard-sections">
+            
+            <!-- Overview Section -->
+            <section class="dashboard-section active" id="overview">
+
+
+                <div class="section-header">
+                    <h2>Dashboard Overview</h2>
+                    <div class="header-actions">
+                        <button class="action-btn primary" onclick="refreshDashboard()">
+                            <i class='bx bx-refresh'></i>
+                            Refresh
+                        </button>
+                    </div>
+                </div>
+
+                <div class="overview-grid">
+                    <!-- Quick Actions Card -->
+                    <div class="overview-card quick-actions">
+                        <h3>Quick Actions</h3>
+                        <div class="quick-actions-grid">
+                            <button class="quick-action-btn" onclick="switchSection('orders')">
+                                <i class='bx bx-plus'></i>
+                                <span>New Order</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="switchSection('tracking')">
+                                <i class='bx bx-search'></i>
+                                <span>Track Package</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="switchSection('rewards')">
+                                <i class='bx bx-gift'></i>
+                                <span>Redeem Points</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="window.open('contact.html', '_blank')">
+                                <i class='bx bx-support'></i>
+                                <span>Support</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity Card -->
+                    <div class="overview-card recent-activity">
+                        <h3>Recent Activity</h3>
+                        <div class="activity-feed" id="activityFeed">
+                            <div class="activity-item">
+                                <div class="activity-icon">
+                                    <i class='bx bx-time'></i>
+                                </div>
+                                <div class="activity-content">
+                                    <div class="activity-title">Welcome to Scentorium!</div>
+                                    <div class="activity-time">Just now</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommended Products -->
+                    <div class="overview-card recommendations">
+                        <h3>Recommended for You</h3>
+                        <div class="recommendations-grid" id="recommendationsGrid">
+                            <div class="recommendation-item">
+                                <div class="rec-image">
+                                    <i class='bx bx-gift'></i>
+                                </div>
+                                <div class="rec-info">
+                                    <div class="rec-name">Discover New Fragrances</div>
+                                    <div class="rec-price">Explore Catalog</div>
+                                </div>
+                                <button class="rec-btn" onclick="window.location.href='catalog.html'">
+                                    View
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Orders Section -->
+            <section class="dashboard-section" id="orders">
+                <div class="section-header">
+                    <h2>Order Management</h2>
+                    <div class="header-actions">
+                        <div class="filter-group">
+                            <select id="orderStatusFilter" class="filter-select">
+                                <option value="all">All Orders</option>
+                                <option value="pending">Pending</option>
+                                <option value="processing">Processing</option>
+                                <option value="shipped">Shipped</option>
+                                <option value="delivered">Delivered</option>
+                            </select>
+                            <input type="date" id="orderDateFilter" class="filter-input">
+                        </div>
+                        <button class="action-btn primary" onclick="createNewOrder()">
+                            <i class='bx bx-plus'></i>
+                            New Order
+                        </button>
+                    </div>
+                </div>
+
+                <div class="orders-container">
+                    <div class="empty-state" id="ordersEmptyState">
+                        <div class="empty-icon">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <h3>No Orders Yet</h3>
+                        <p>Start shopping to see your orders here</p>
+                        <button class="action-btn primary" onclick="window.location.href='catalog.html'">
+                            Start Shopping
+                        </button>
+                    </div>
+                    <div class="orders-list" id="ordersList">
+                        <!-- Orders will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tracking Section -->
+            <section class="dashboard-section" id="tracking">
+                <div class="section-header">
+                    <h2>Package Tracking</h2>
+                </div>
+
+                <div class="tracking-container">
+                    <div class="tracking-search-card">
+                        <h3>Track Your Package</h3>
+                        <div class="tracking-input-group">
+                            <input type="text" id="trackingInput" placeholder="Enter tracking number..." class="tracking-input">
+                            <button class="track-btn" onclick="trackPackage()">
+                                <i class='bx bx-search'></i>
+                                Track
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="active-shipments" id="activeShipments">
+                        <div class="empty-state">
+                            <div class="empty-icon">
+                                <i class='bx bx-map-pin'></i>
+                            </div>
+                            <h3>No Active Shipments</h3>
+                            <p>Your packages will appear here when shipped</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rewards Section -->
+            <section class="dashboard-section" id="rewards">
+                <div class="section-header">
+                    <h2>Rewards & Loyalty</h2>
+                </div>
+
+                <div class="rewards-container">
+                    <div class="coming-soon-section">
+                        <div class="coming-soon-card">
+                            <div class="coming-soon-icon">
+                                <i class='bx bx-gift'></i>
+                            </div>
+                            <h3>Rewards Program</h3>
+                            <div class="coming-soon-badge">
+                                <i class='bx bx-time'></i>
+                                Coming Soon
+                            </div>
+                            <p>We're building an exciting rewards program with exclusive benefits, loyalty points, and special perks for our valued customers.</p>
+                            <div class="coming-soon-features">
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Earn points on every purchase</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Exclusive member discounts</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Birthday & anniversary rewards</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Early access to new fragrances</span>
+                                </div>
+                            </div>
+                            <button class="notify-btn" onclick="notifyWhenReady('rewards')">
+                                <i class='bx bx-bell'></i>
+                                Notify Me When Available
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Referrals Section -->
+            <section class="dashboard-section" id="referrals">
+                <div class="section-header">
+                    <h2>Referral Program</h2>
+                </div>
+
+                <div class="referrals-container">
+                    <div class="coming-soon-section">
+                        <div class="coming-soon-card">
+                            <div class="coming-soon-icon">
+                                <i class='bx bx-group'></i>
+                            </div>
+                            <h3>Referral Program</h3>
+                            <div class="coming-soon-badge">
+                                <i class='bx bx-time'></i>
+                                Coming Soon
+                            </div>
+                            <p>Share the luxury of Scentorium with friends and family. Our referral program will reward you for introducing others to our exquisite fragrance collection.</p>
+                            <div class="coming-soon-features">
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Earn rewards for every successful referral</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Your friends get exclusive welcome discounts</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Track your referral performance</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class='bx bx-check'></i>
+                                    <span>Easy sharing across social platforms</span>
+                                </div>
+                            </div>
+                            <button class="notify-btn" onclick="notifyWhenReady('referrals')">
+                                <i class='bx bx-bell'></i>
+                                Notify Me When Available
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile Section -->
+            <section class="dashboard-section" id="profile">
+                <div class="section-header">
+                    <h2>Profile Settings</h2>
+                </div>
+
+                <div class="profile-container">
+                    <div class="profile-form-card">
+                        <h3>Personal Information</h3>
+                        <form class="profile-form" id="profileUpdateForm">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="save-btn">
+                                    <i class='bx bx-save'></i>
+                                    Save Changes
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="preferences-card">
+                        <h3>Preferences</h3>
+                        <div class="preferences-grid">
+                            <div class="preference-item">
+                                <div class="preference-info">
+                                    <div class="preference-title">Email Notifications</div>
+                                    <div class="preference-desc">Receive updates about your orders</div>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="emailNotifications" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="preference-item">
+                                <div class="preference-info">
+                                    <div class="preference-title">SMS Notifications</div>
+                                    <div class="preference-desc">Get text updates for shipping</div>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="smsNotifications">
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="preference-item">
+                                <div class="preference-info">
+                                    <div class="preference-title">Marketing Emails</div>
+                                    <div class="preference-desc">Receive promotional offers</div>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="marketingEmails" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-sidebar-header">
+            <div class="cart-header-links">
+                <span onclick="switchToSection('wishlist')">Wishlist(0)</span>
+                <span onclick="switchToSection('account')">My Account</span>
+                <span onclick="switchToSection('cart')" class="active">Bag(0)</span>
+            </div>
+            <button class="cart-sidebar-close" id="cartSidebarClose">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+        
+        <div class="cart-sidebar-body">
+            <div id="cartItemsList">
+                <div class="cart-empty-state" id="cartEmptyState">
+                    <i class='bx bx-shopping-bag'></i>
+                    <h3>Your bag is empty</h3>
+                    <p>Add some items to your bag to get started</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-sidebar-footer" id="cartSidebarFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Subtotal: </span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="cartSidebarCheckout">
+                Checkout - <span id="cartSidebarTotal">$0.00</span>
+            </button>
+            <button class="continue-shopping-btn" id="continueShopping">
+                Continue Shopping
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="script.js"></script>
+    <script src="admin-panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scentorium - Luxury Fragrances</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+   <!-- Promotional Brand Marquee -->
+    <div class="promo-brand-marquee">
+      <div class="marquee-wrapper">
+        <div class="marquee-track" id="promoBrandTrack">
+          <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+          <span class="promo-item">✨ New DIOR Collection Available Now</span>
+          <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+          <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+          <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+          <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+          <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+          <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="promo-item">🔥 CHANEL No.5 - 35% OFF Limited Time</span>
+          <span class="promo-item">✨ New DIOR Collection Available Now</span>
+          <span class="promo-item">💎 TOM FORD Black Friday Sale - Up to 40% OFF</span>
+          <span class="promo-item">🎁 Free Gift Wrapping on Orders Over $100</span>
+          <span class="promo-item">🚚 Free Shipping Worldwide - No Minimum</span>
+          <span class="promo-item">⭐ VERSACE Bestsellers - Buy 2 Get 1 Free</span>
+          <span class="promo-item">🌟 CREED Aventus Back in Stock</span>
+          <span class="promo-item">💝 Holiday Gift Sets Now Available</span>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <!-- Desktop Header (shown on desktop) -->
+      <div class="desktop-header">
+        <h1><a href="index.html">Scentorium</a></h1>
+        <nav class="nav2-links">
+          <div class="search-container">
+            <form class="search-form" action="/search" method="GET">
+              <input type="text" name="q" placeholder="Search...">
+              <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+            </form>
+          </div>
+
+          <ul>
+            <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+            <li>
+              <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+                <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+                <span class="wishlist-count" id="wishlistCount">0</span>
+              </a>
+            </li>
+            <li>
+              <a href="checkout.html" id="cartTrigger" style="position: relative;">
+                <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+                <span class="cart-count" id="cartCount" style="display: none;">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Mobile Header (shown on mobile) -->
+      <div class="header-top-row">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle">
+          <i class='bx bx-menu'></i>
+        </button>
+        <h1><a href="index.html">Scentorium</a></h1>
+        <nav class="nav2-links">
+          <ul>
+            <li><a href="#account" id="accountTriggerMobile"><i class='bx bx-user' style='color:#003825;'></i></a></li>
+            <li>
+              <a href="#wishlist" id="wishlistTriggerMobile" style="position: relative;">
+                <i class='bx bx-heart' style='color:#003825;'></i>
+                <span class="wishlist-count" id="wishlistCountMobile">0</span>
+              </a>
+            </li>
+            <li>
+              <a href="checkout.html" id="cartTriggerMobile" style="position: relative;">
+                <i class='bx bx-shopping-bag' style='color:#003825;'></i>
+                <span class="cart-count" id="cartCountMobile" style="display: none;">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Mobile Search (shown on mobile below the top row) -->
+      <div class="mobile-search">
+        <form class="search-form" action="/search" method="GET">
+          <input type="text" name="q" placeholder="Search fragrances...">
+          <button type="submit"><i class='bx bx-search-alt'></i></button>
+        </form>
+        <div class="mobile-search-results" style="display: none;"></div>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <h3>Menu</h3>
+        <button class="mobile-menu-close" id="mobileMenuClose">
+          <i class='bx bx-x'></i>
+        </button>
+      </div>
+      <nav class="mobile-menu-nav">
+        <ul>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="brands">
+              <span>Shop By Brand</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="brands-dropdown">
+              <a href="catalog.html?brand=dior">Dior</a>
+              <a href="catalog.html?brand=chanel">Chanel</a>
+              <a href="catalog.html?brand=versace">Versace</a>
+              <a href="catalog.html?brand=gucci">Gucci</a>
+              <a href="catalog.html?brand=calvin-klein">Calvin Klein</a>
+              <a href="catalog.html?brand=hugo-boss">Hugo Boss</a>
+              <a href="catalog.html">View All Brands</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="men">
+              <span>Men</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="men-dropdown">
+              <a href="catalog.html?category=men&filter=new">New Arrivals</a>
+              <a href="catalog.html?category=men&filter=bestsellers">Bestsellers</a>
+              <a href="catalog.html?category=men&filter=edt">Eau de Toilette</a>
+              <a href="catalog.html?category=men&filter=edp">Eau de Parfum</a>
+              <a href="catalog.html?category=men&filter=luxury">Luxury Collection</a>
+              <a href="catalog.html?category=men">Shop All Men's</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="women">
+              <span>Women</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="women-dropdown">
+              <a href="catalog.html?category=women&filter=new">New Arrivals</a>
+              <a href="catalog.html?category=women&filter=bestsellers">Bestsellers</a>
+              <a href="catalog.html?category=women&filter=floral">Floral Bliss</a>
+              <a href="catalog.html?category=women&filter=oriental">Oriental Essence</a>
+              <a href="catalog.html?category=women&filter=luxury">Luxury Collection</a>
+              <a href="catalog.html?category=women">Shop All Women's</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="unisex">
+              <span>Unisex</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="unisex-dropdown">
+              <a href="catalog.html?category=unisex&filter=fresh">Fresh & Crisp</a>
+              <a href="catalog.html?category=unisex&filter=woody">Woody Elegance</a>
+              <a href="catalog.html?category=unisex&filter=gourmand">Sweet Gourmand</a>
+              <a href="catalog.html?category=unisex&filter=limited">Limited Editions</a>
+              <a href="catalog.html?category=unisex">Shop All Unisex</a>
+            </div>
+          </li>
+          <li>
+            <a href="#" class="dropdown-toggle" data-dropdown="gifts">
+              <span>Gift Sets</span>
+              <i class='bx bx-chevron-down'></i>
+            </a>
+            <div class="dropdown-content" id="gifts-dropdown">
+              <a href="catalog.html?category=gift-sets&filter=him">For Him</a>
+              <a href="catalog.html?category=gift-sets&filter=her">For Her</a>
+              <a href="catalog.html?category=gift-sets&filter=unisex">Unisex</a>
+              <a href="catalog.html?category=gift-sets&filter=luxury">Luxury Gift Boxes</a>
+              <a href="catalog.html?category=gift-sets&filter=travel">Travel Minis</a>
+              <a href="catalog.html?category=gift-sets">All Gift Sets</a>
+            </div>
+          </li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#sale" style="color: #dc2626; font-weight: 600;">Sale</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Separate full-width nav -->
+    <nav class="nav1-links">
+      <ul>
+        <li class="nav-item dropdown">
+          <a href="catalog.html" class="nav-link">Shop By Brand <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Popular Brands</h4>
+              <a href="catalog.html?brand=dior" class="dropdown-link">Dior</a>
+              <a href="catalog.html?brand=chanel" class="dropdown-link">Chanel</a>
+              <a href="catalog.html?brand=versace" class="dropdown-link">Versace</a>
+              <a href="catalog.html?brand=gucci" class="dropdown-link">Gucci</a>
+              <a href="catalog.html?brand=calvin-klein" class="dropdown-link">Calvin Klein</a>
+              <a href="catalog.html?brand=hugo-boss" class="dropdown-link">Hugo Boss</a>
+              <a href="catalog.html" class="dropdown-link view-all">View All Brands</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=men" class="nav-link">Men <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Men's Fragrances</h4>
+              <a href="catalog.html?category=men&filter=new" class="dropdown-link">New Arrivals</a>
+              <a href="catalog.html?category=men&filter=bestsellers" class="dropdown-link">Bestsellers</a>
+              <a href="catalog.html?category=men&filter=edt" class="dropdown-link">Eau de Toilette</a>
+              <a href="catalog.html?category=men&filter=edp" class="dropdown-link">Eau de Parfum</a>
+              <a href="catalog.html?category=men&filter=luxury" class="dropdown-link">Luxury Collection</a>
+              <a href="catalog.html?category=men" class="dropdown-link view-all">Shop All Men's</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=women" class="nav-link">Women <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Women's Fragrances</h4>
+              <a href="catalog.html?category=women&filter=new" class="dropdown-link">New Arrivals</a>
+              <a href="catalog.html?category=women&filter=bestsellers" class="dropdown-link">Bestsellers</a>
+              <a href="catalog.html?category=women&filter=floral" class="dropdown-link">Floral Bliss</a>
+              <a href="catalog.html?category=women&filter=oriental" class="dropdown-link">Oriental Essence</a>
+              <a href="catalog.html?category=women&filter=luxury" class="dropdown-link">Luxury Collection</a>
+              <a href="catalog.html?category=women" class="dropdown-link view-all">Shop All Women's</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=unisex" class="nav-link">Unisex <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Unisex Fragrances</h4>
+              <a href="catalog.html?category=unisex&filter=fresh" class="dropdown-link">Fresh & Crisp</a>
+              <a href="catalog.html?category=unisex&filter=woody" class="dropdown-link">Woody Elegance</a>
+              <a href="catalog.html?category=unisex&filter=gourmand" class="dropdown-link">Sweet Gourmand</a>
+              <a href="catalog.html?category=unisex&filter=limited" class="dropdown-link">Limited Editions</a>
+              <a href="catalog.html?category=unisex" class="dropdown-link view-all">Shop All Unisex</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="catalog.html?category=gift-sets" class="nav-link">Gift Sets <i class='bx bx-chevron-down'></i></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-section">
+              <h4 class="dropdown-title">Gift Collections</h4>
+              <a href="catalog.html?category=gift-sets&filter=him" class="dropdown-link">For Him</a>
+              <a href="catalog.html?category=gift-sets&filter=her" class="dropdown-link">For Her</a>
+              <a href="catalog.html?category=gift-sets&filter=unisex" class="dropdown-link">Unisex</a>
+              <a href="catalog.html?category=gift-sets&filter=luxury" class="dropdown-link">Luxury Gift Boxes</a>
+              <a href="catalog.html?category=gift-sets&filter=travel" class="dropdown-link">Travel Minis</a>
+              <a href="catalog.html?category=gift-sets" class="dropdown-link view-all">All Gift Sets</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About us</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        <li class="nav-item"><a href="#sale" class="nav-link REDSALE">Sale</a></li>
+      </ul>
+    </nav>
+
+    <div class="promo-bar">
+      Free shipping on orders over $50! Limited time only.
+    </div>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb-nav">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a href="index.html">
+              <i class='bx bx-home-alt'></i>
+              Home
+            </a>
+          </li>
+          <li class="breadcrumb-item active">
+            <i class='bx bx-store'></i>
+            Catalog
+          </li>
+        </ol>
+      </div>
+    </nav>
+
+
+
+    <!-- Product Grid -->
+    <main class="main-content">
+        <div class="container full-width">
+            <div class="catalog-layout">
+                <!-- Advanced Filters Sidebar -->
+                <aside class="filters-sidebar">
+                    <div class="sidebar-header">
+                        <h3>Filters</h3>
+                    </div>
+                    
+                    <!-- Special Offers -->
+                    <div class="filter-section">
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="offers" value="coupon">
+                                <span>Coupon Offers</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="offers" value="fast">
+                                <span>Get it Fast</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Price -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Price <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="price-range">
+                                <div class="price-inputs">
+                                    <input type="number" id="price-min" placeholder="Min" min="0" max="1000">
+                                    <span>to</span>
+                                    <input type="number" id="price-max" placeholder="Max" min="0" max="1000">
+                                </div>
+                                <div class="price-slider">
+                                    <input type="range" id="price-range" min="0" max="1000" value="500">
+                                </div>
+                                <div class="price-labels">
+                                    <span>$0</span>
+                                    <span>$1000+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Brand -->
+                    <div class="filter-section expandable expanded">
+                        <h4 class="filter-title">Brand <i class='bx bx-minus'></i></h4>
+                        <div class="filter-content">
+                            <div class="brand-search">
+                                <input type="text" placeholder="Find a brand" class="brand-search-input">
+                                <i class='bx bx-search'></i>
+                            </div>
+                            <div class="brand-letters">
+                                <span class="letter-btn active">A</span>
+                                <span class="letter-btn">B</span>
+                                <span class="letter-btn">C</span>
+                                <span class="letter-btn">D</span>
+                                <span class="letter-btn">E</span>
+                                <span class="letter-btn">F</span>
+                                <span class="letter-btn">G</span>
+                                <span class="letter-btn">H</span>
+                                <span class="letter-btn">I</span>
+                                <span class="letter-btn">J</span>
+                                <span class="letter-btn">K</span>
+                                <span class="letter-btn">L</span>
+                                <span class="letter-btn">M</span>
+                                <span class="letter-btn">N</span>
+                                <span class="letter-btn">O</span>
+                                <span class="letter-btn">P</span>
+                                <span class="letter-btn">Q</span>
+                                <span class="letter-btn">R</span>
+                                <span class="letter-btn">S</span>
+                                <span class="letter-btn">T</span>
+                                <span class="letter-btn">U</span>
+                                <span class="letter-btn">V</span>
+                                <span class="letter-btn">W</span>
+                                <span class="letter-btn">X</span>
+                                <span class="letter-btn">Y</span>
+                                <span class="letter-btn">Z</span>
+                            </div>
+                            <div class="filter-options brand-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="absolut">
+                                    <span>1 MILLION</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="12-parfumeurs">
+                                    <span>12 Parfumeurs</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="4711">
+                                    <span>4711</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="abercrombie">
+                                    <span>Abercrombie And Fitch</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="acqua-kappa">
+                                    <span>Acqua Kappa</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="acqua-di-parma">
+                                    <span>Acqua Di Parma</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand" value="addiction-gas">
+                                    <span>Addiction Gas</span>
+                                </label>
+                            </div>
+                            <button class="see-more-btn">See More</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Gender -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Gender <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="gender" value="men">
+                                    <span>Men</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="gender" value="women">
+                                    <span>Women</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="gender" value="unisex">
+                                    <span>Unisex</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Fragrance Size -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Fragrance Size <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="30ml">
+                                    <span>30ML</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="50ml">
+                                    <span>50ML</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="90ml">
+                                    <span>90ML</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="size" value="100ml">
+                                    <span>100ML</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Category -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Category <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="all" checked>
+                                    <span>All Products</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="men">
+                                    <span>Men's Fragrances</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="women">
+                                    <span>Women's Fragrances</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="category" value="unisex">
+                                    <span>Unisex Fragrances</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Type -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Type <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="type" value="edp">
+                                    <span>Eau de Parfum (EDP)</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="type" value="edt">
+                                    <span>Eau de Toilette (EDT)</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="type" value="edc">
+                                    <span>Eau de Cologne (EDC)</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Base -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Base <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="base" value="woody">
+                                    <span>Woody</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="base" value="floral">
+                                    <span>Floral</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="base" value="oriental">
+                                    <span>Oriental</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="base" value="fresh">
+                                    <span>Fresh</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Beauty Group -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Beauty Group <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="beauty-group" value="luxury">
+                                    <span>Luxury</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="beauty-group" value="designer">
+                                    <span>Designer</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="beauty-group" value="niche">
+                                    <span>Niche</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Brand Type -->
+                    <div class="filter-section expandable">
+                        <h4 class="filter-title">Brand Type <i class='bx bx-plus'></i></h4>
+                        <div class="filter-content">
+                            <div class="filter-options">
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand-type" value="original">
+                                    <span>Original</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand-type" value="inspired">
+                                    <span>Inspired</span>
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" name="brand-type" value="generic">
+                                    <span>Generic</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Products Content -->
+                <div class="products-content">
+                    <!-- Toolbar -->
+                    <div class="products-toolbar">
+                        <div class="toolbar-left">
+                            <button class="mobile-filter-toggle">
+                                <i class='bx bx-filter-alt'></i> Filters
+                            </button>
+                            <span class="results-count">Showing 8 of 156 products</span>
+                        </div>
+                        
+                        <div class="toolbar-right">
+                            <!-- Grid View Toggle -->
+                            <div class="grid-toggle">
+                                <button class="grid-btn" data-grid="3">
+                                    <i class='bx bx-grid-alt'></i>
+                                </button>
+                                <button class="grid-btn active" data-grid="4">
+                                    <i class='bx bx-grid'></i>
+                                </button>
+                                <button class="grid-btn" data-grid="5">
+                                    <i class='bx bx-grid-small'></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Sort Dropdown -->
+                            <div class="sort-filter">
+                                <select>
+                                    <option>Sort by: Featured</option>
+                                    <option>Price: Low to High</option>
+                                    <option>Price: High to Low</option>
+                                    <option>Newest First</option>
+                                    <option>Best Selling</option>
+                                    <option>Top Rated</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="products-grid grid-4">
+                <!-- Product 1 -->
+                <div class="product-card sale">
+                    <div class="product-image">
+                        <div class="sale-badge">-25%</div>
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Chanel No. 5 EDP For Women 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$335</span>
+                            <span class="original-price">$450</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dior Sauvage EDT For Men 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$285</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card sale">
+                    <div class="product-image">
+                        <div class="sale-badge">-30%</div>
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tom Ford Black Orchid EDP 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$245</span>
+                            <span class="original-price">$350</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Versace Eros EDT For Men 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$195</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card sale">
+                    <div class="product-image">
+                        <div class="sale-badge">-20%</div>
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Creed Aventus EDP For Men 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$320</span>
+                            <span class="original-price">$400</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Yves Saint Laurent Black Opium 90ML</h3>
+                        <div class="price">
+                            <span class="current-price">$225</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card sale">
+                    <div class="product-image">
+                        <div class="sale-badge">-15%</div>
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Giorgio Armani Acqua di Gio 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$170</span>
+                            <span class="original-price">$200</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-img-placeholder">
+                            <i class='bx bx-package'></i>
+                        </div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class='bx bx-heart'></i></button>
+                            <button class="action-btn"><i class='bx bx-show'></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lancôme La Vie Est Belle EDP 100ML</h3>
+                        <div class="price">
+                            <span class="current-price">$280</span>
+                        </div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination-container">
+                        <div class="pagination" id="pagination">
+                            <!-- Pagination buttons will be generated by JavaScript -->
+                        </div>
+                        <div class="pagination-info">
+                            <span id="pagination-info">Showing 1-12 of 30 results</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Unified Sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="unified-sidebar" id="unifiedSidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-tabs">
+          <button class="sidebar-tab" data-tab="account" id="accountTab">
+            <i class='bx bx-user'></i>
+            <span>Account</span>
+          </button>
+          <button class="sidebar-tab" data-tab="wishlist" id="wishlistTab">
+            <i class='bx bx-heart'></i>
+            <span>Wishlist</span>
+            <span class="tab-count" id="wishlistTabCount">0</span>
+          </button>
+          <button class="sidebar-tab active" data-tab="cart" id="cartTab">
+            <i class='bx bx-shopping-bag'></i>
+            <span>Cart</span>
+            <span class="tab-count" id="cartTabCount">0</span>
+          </button>
+        </div>
+        <button class="sidebar-close" id="sidebarClose">
+          <i class='bx bx-x'></i>
+        </button>
+      </div>
+
+      <div class="sidebar-body">
+        <!-- Account Content -->
+        <div class="sidebar-content" id="accountContent" style="display: none;">
+          <div class="auth-forms" id="authForms">
+            <!-- Login Form -->
+            <div class="auth-form" id="loginForm">
+              <h3>Sign In</h3>
+              <form id="loginFormEl">
+                <div class="form-group">
+                  <label for="loginEmail">Email</label>
+                  <input type="email" id="loginEmail" required>
+                </div>
+                <div class="form-group">
+                  <label for="loginPassword">Password</label>
+                  <input type="password" id="loginPassword" required>
+                </div>
+                <button type="submit" class="auth-submit-btn">Sign In</button>
+              </form>
+              <button type="button" class="auth-toggle-btn" onclick="toggleAuthForm()">
+                Don't have an account? Sign up
+              </button>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-form" id="registerForm" style="display: none;">
+              <h3>Create Account</h3>
+              <form id="registerFormEl">
+                <div class="form-group">
+                  <label for="registerName">Full Name</label>
+                  <input type="text" id="registerName" required>
+                </div>
+                <div class="form-group">
+                  <label for="registerEmail">Email</label>
+                  <input type="email" id="registerEmail" required>
+                </div>
+                <div class="form-group">
+                  <label for="registerPassword">Password</label>
+                  <input type="password" id="registerPassword" required>
+                </div>
+                <button type="submit" class="auth-submit-btn">Create Account</button>
+              </form>
+              <button type="button" class="auth-toggle-btn" onclick="toggleAuthForm()">
+                Already have an account? Sign in
+              </button>
+            </div>
+          </div>
+
+          <!-- User Profile (shown when logged in) -->
+          <div class="user-profile" id="userProfile" style="display: none;">
+            <div class="user-greeting">
+              <h3 id="userWelcome">Welcome back!</h3>
+            </div>
+            <div class="account-actions">
+              <button class="account-action-btn">
+                <i class='bx bx-package'></i>
+                My Orders
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-user-circle'></i>
+                Profile Settings
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-map'></i>
+                Addresses
+              </button>
+              <button class="account-action-btn">
+                <i class='bx bx-credit-card'></i>
+                Payment Methods
+              </button>
+              <button class="account-action-btn logout-btn" onclick="logout()">
+                <i class='bx bx-log-out'></i>
+                Sign Out
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wishlist Content -->
+        <div class="sidebar-content" id="wishlistContent" style="display: none;">
+          <div class="wishlist-items" id="wishlistItems">
+            <div class="empty-wishlist" id="emptyWishlist">
+              <i class='bx bx-heart'></i>
+              <h3>Your wishlist is empty</h3>
+              <p>Save items you love for later. Start exploring and add some products!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart Content -->
+        <div class="sidebar-content active" id="cartContent">
+          <div class="cart-items-list" id="cartItemsList">
+            <div class="cart-empty-state" id="cartEmptyState">
+              <div class="empty-bag-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7.5 7.5C7.5 5.01472 9.51472 3 12 3C14.4853 3 16.5 5.01472 16.5 7.5V8.5H19C19.5523 8.5 20 8.94772 20 9.5V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V9.5C4 8.94772 4.44772 8.5 5 8.5H7.5V7.5Z" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="9" cy="14" r="0.5" fill="currentColor"/>
+                  <circle cx="15" cy="14" r="0.5" fill="currentColor"/>
+                  <path d="M9 16.5C9.91667 17.1667 11.0833 17.1667 12 16.5C12.9167 17.1667 14.0833 17.1667 15 16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Your shopping bag is empty</h3>
+              <p>You have no items in your shopping bag. Let's go buy something!</p>
+              <button class="continue-shopping-btn" id="continueShopping">
+                Continue Shopping
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-footer" id="sidebarFooter">
+        <!-- Cart Footer -->
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+          <div class="cart-total-section">
+            <div class="cart-subtotal">
+              <span>Subtotal:</span>
+              <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="cart-total-final">
+              <span>Total:</span>
+              <span id="cartSidebarTotal">$0.00</span>
+            </div>
+          </div>
+          <button class="cart-checkout-btn" id="cartSidebarCheckout">
+            <i class='bx bx-lock'></i>
+            Secure Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+
+    
+
+    <!-- Scentorium Footer - Timescale Style -->
+    <footer class="timescale-footer">
+      <div class="footer-container">
+
+
+        <!-- Main Footer Grid -->
+        <div class="footer-grid">
+
+          <!-- Brand Section -->
+          <div class="footer-brand-section">
+            <div class="footer-logo">
+              <div class="logo-icon">
+                <i class='bx bx-diamond'></i>
+              </div>
+              <span class="logo-text">Scentorium</span>
+            </div>
+            <p class="brand-tagline">Crafting memorable moments through the art of fine fragrance</p>
+          </div>
+
+          <!-- Products Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Collections</h3>
+            <ul class="footer-links">
+              <li><a href="#">Men's Fragrances</a></li>
+              <li><a href="#">Women's Fragrances</a></li>
+              <li><a href="#">Unisex Scents</a></li>
+              <li><a href="#">Niche & Artisan</a></li>
+              <li><a href="#">Limited Editions</a></li>
+              <li><a href="#">Travel Sizes</a></li>
+            </ul>
+          </div>
+
+          <!-- Learn Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Discover</h3>
+            <ul class="footer-links">
+              <li><a href="#">Fragrance Guide</a></li>
+              <li><a href="#">Scent Notes</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Care Instructions</a></li>
+              <li><a href="#">Reviews</a></li>
+              <li><a href="#">New Releases</a></li>
+            </ul>
+          </div>
+
+          <!-- Company Column -->
+          <div class="footer-column">
+            <h3 class="footer-column-title">Company</h3>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter Section -->
+          <div class="footer-newsletter-section">
+            <h4 class="newsletter-title">Subscribe to the Scentorium Newsletter</h4>
+            <form class="newsletter-form" id="footerNewsletterForm">
+              <input 
+                type="email" 
+                placeholder="Your email" 
+                required 
+                id="footerNewsletterEmail"
+                class="newsletter-input"
+              >
+              <button type="submit" class="newsletter-button">Subscribe</button>
+            </form>
+            <p class="newsletter-disclaimer">
+              By submitting, you acknowledge Scentorium's <a href="#">Privacy Policy</a>
+            </p>
+
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+              <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+              <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+              <a href="#" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+              <a href="#" aria-label="TikTok"><i class='bx bxl-tiktok'></i></a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Payment Methods Section -->
+        <div class="footer-payment-methods">
+          <div class="payment-section">
+            <h4 class="payment-title">Secure Payment Methods</h4>
+            <div class="payment-icons-grid">
+              <div class="payment-item">
+                <i class='bx bxl-visa'></i>
+                <span>Visa</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-mastercard'></i>
+                <span>Mastercard</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-paypal'></i>
+                <span>PayPal</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bx-credit-card'></i>
+                <span>Amex</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-apple'></i>
+                <span>Apple Pay</span>
+              </div>
+              <div class="payment-item">
+                <i class='bx bxl-google'></i>
+                <span>Google Pay</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="security-section">
+            <div class="security-badge">
+              <i class='bx bx-shield-check'></i>
+              <span>SSL Secured</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-lock-alt'></i>
+              <span>Privacy Protected</span>
+            </div>
+            <div class="security-badge">
+              <i class='bx bx-badge-check'></i>
+              <span>100% Authentic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <div class="footer-copyright">
+            <p>&copy; 2024 Scentorium Inc. All rights reserved.</p>
+          </div>
+          <div class="footer-legal-links">
+            <a href="privacy-preferences.html">Privacy preferences</a>
+            <a href="shipping-policy.html">Shipping</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" title="Back to top">
+      <i class='bx bx-chevron-up'></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

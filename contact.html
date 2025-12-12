@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact Us - Scentorium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="bar">
+        <div class="center">Free shipping on orders over $150 | Authenticity guaranteed</div>
+        <div class="right">Need help? Call 1-800-SCENT-01</div>
+    </div>
+
+    <header class="header">
+        <h1>Scentorium</h1>
+        <nav class="nav2-links">
+            <div class="search-container">
+                <form class="search-form" action="/search" method="GET">
+                    <input type="text" name="q" placeholder="Search...">
+                    <button type="submit"><i class='bx bx-search-alt' style='color:#003825; font-size: 18px;'></i></button>
+                </form>
+            </div>
+
+            <ul>
+                <li><a href="#account" id="accountTrigger"><i class='bx bx-user' style='color:#003825; margin-right: 5px; font-size: 27px;'></i></a></li>
+                <li>
+                    <a href="#wishlist" id="wishlistTrigger" style="position: relative;">
+                        <i class='bx bx-heart' style='color:#003825; font-size: 24px;'></i>
+                        <span class="wishlist-count" id="wishlistCount">0</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="checkout.html" id="cartTrigger" style="position: relative;">
+                        <i class='bx bx-shopping-bag' style='color:#003825; font-size: 24px;'></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <nav class="nav1-links">
+        <ul>
+            <li><a href="catalog.html">Shop By Brand</a></li>
+            <li><a href="#about">Christian Dior</a></li>
+            <li><a href="#contact">Creed</a></li>
+            <li><a href="index.html">Giorgio Armani</a></li>
+            <li><a href="#about">Dolce & Gabbana</a></li>
+            <li><a href="#contact">Givenchy</a></li>
+            <li><a href="index.html">Versace</a></li>
+            <li><a href="#about">Prada</a></li>
+            <li><a href="#contact">Burberry</a></li>
+            <li><a href="index.html">Guerlain</a></li>
+            <li><a href="#about">Hermes</a></li>
+            <li><a href="#sale" class="REDSALE">Sale</a></li>
+        </ul>
+    </nav>
+
+    <!-- Breadcrumb Navigation -->
+    <div class="breadcrumb-container">
+        <div class="breadcrumb">
+            <ol>
+                <li><a href="index.html"><i class='bx bx-home'></i> Home</a></li>
+                <li><span>Contact Us</span></li>
+            </ol>
+        </div>
+    </div>
+
+    <main class="contact-main">
+        <!-- Hero Section -->
+        <section class="contact-hero">
+            <div class="hero-gradient"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class='bx bx-message-dots'></i>
+                    <span>Get in Touch</span>
+                </div>
+                <h1 class="hero-title">We'd Love to Hear From You</h1>
+                <p class="hero-subtitle">Experience exceptional customer service from our fragrance experts. We're here to help you find your perfect scent or assist with any questions.</p>
+            </div>
+        </section>
+
+        <!-- Contact Grid -->
+        <section class="contact-grid-section">
+            <div class="contact-container">
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h2>Send Us a Message</h2>
+                        <p>Our fragrance specialists typically respond within 2-4 hours during business hours.</p>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a topic</option>
+                                <option value="product-inquiry">Product Inquiry</option>
+                                <option value="order-status">Order Status</option>
+                                <option value="returns-exchanges">Returns & Exchanges</option>
+                                <option value="fragrance-consultation">Fragrance Consultation</option>
+                                <option value="bulk-orders">Bulk Orders</option>
+                                <option value="partnerships">Business Partnerships</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="orderNumber">Order Number (if applicable)</label>
+                            <input type="text" id="orderNumber" name="orderNumber" placeholder="e.g., SC-12345">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to our newsletter for exclusive offers and new fragrance releases</label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <i class='bx bx-send'></i>
+                            <div class="btn-loading" style="display: none;">
+                                <i class='bx bx-loader-alt bx-spin'></i>
+                            </div>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-card">
+                        <h3>Contact Information</h3>
+                        <p class="contact-intro">Connect with our luxury fragrance experts through multiple channels.</p>
+
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class='bx bx-phone'></i>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Phone Support</h4>
+                                    <p class="method-value">1-800-SCENT-01</p>
+                                    <p class="method-note">Mon-Fri: 9 AM - 8 PM EST<br>Sat-Sun: 10 AM - 6 PM EST</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class='bx bx-envelope'></i>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Email Support</h4>
+                                    <p class="method-value">hello@scentorium.com</p>
+                                    <p class="method-note">Response within 2-4 hours</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class='bx bx-chat'></i>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Live Chat</h4>
+                                    <p class="method-value">Available on our website</p>
+                                    <p class="method-note">Mon-Fri: 9 AM - 8 PM EST</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-method">
+                                <div class="method-icon">
+                                    <i class='bx bx-map'></i>
+                                </div>
+                                <div class="method-details">
+                                    <h4>Headquarters</h4>
+                                    <p class="method-value">123 Fragrance Avenue<br>New York, NY 10001</p>
+                                    <p class="method-note">Visit by appointment only</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-connect">
+                            <h4>Follow Us</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class='bx bxl-instagram'></i></a>
+                                <a href="#" class="social-link"><i class='bx bxl-facebook'></i></a>
+                                <a href="#" class="social-link"><i class='bx bxl-twitter'></i></a>
+                                <a href="#" class="social-link"><i class='bx bxl-youtube'></i></a>
+                                <a href="#" class="social-link"><i class='bx bxl-tiktok'></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="quick-actions-card">
+                        <h3>Quick Actions</h3>
+                        <div class="quick-action-buttons">
+                            <a href="#" class="quick-action-btn">
+                                <i class='bx bx-package'></i>
+                                <span>Track Your Order</span>
+                            </a>
+                            <a href="return-policy.html" class="quick-action-btn">
+                                <i class='bx bx-refresh'></i>
+                                <span>Return Policy</span>
+                            </a>
+                            <a href="#" class="quick-action-btn">
+                                <i class='bx bx-help-circle'></i>
+                                <span>FAQ</span>
+                            </a>
+                            <a href="#" class="quick-action-btn">
+                                <i class='bx bx-heart'></i>
+                                <span>Fragrance Guide</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Support Features -->
+        <section class="support-features">
+            <div class="support-container">
+                <div class="features-header">
+                    <h2>Premium Customer Experience</h2>
+                    <p>Experience the Scentorium difference with our luxury customer service</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class='bx bx-user-check'></i>
+                        </div>
+                        <h3>Personal Fragrance Consultant</h3>
+                        <p>Get personalized recommendations from our certified fragrance specialists</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class='bx bx-time'></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Round-the-clock assistance for urgent inquiries and order support</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class='bx bx-shield-check'></i>
+                        </div>
+                        <h3>Authenticity Guarantee</h3>
+                        <p>Every product comes with our 100% authenticity guarantee and certificate</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class='bx bx-medal'></i>
+                        </div>
+                        <h3>VIP Treatment</h3>
+                        <p>Priority support and exclusive access for our valued customers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Preview -->
+        <section class="faq-preview">
+            <div class="faq-container">
+                <div class="faq-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Quick answers to common questions about Scentorium</p>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How can I verify the authenticity of my fragrance?</span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Every Scentorium fragrance comes with a certificate of authenticity and unique verification code. You can verify your product on our website or contact our customer service.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>What is your return policy?</span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We offer a 30-day return policy for unopened items in original packaging. Opened fragrances can be exchanged within 14 days with our satisfaction guarantee.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>Do you offer fragrance consultations?</span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes! Our certified fragrance consultants are available for personalized recommendations via phone, chat, or video consultation. Book your free session today.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" onclick="toggleFAQ(this)">
+                            <span>How long does shipping take?</span>
+                            <i class='bx bx-chevron-down'></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Standard shipping takes 3-5 business days. Express shipping (1-2 days) and same-day delivery are available in select areas. All orders are fully insured and tracked.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-footer">
+                    <a href="#" class="view-all-faq">View All FAQ <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Unified Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-sidebar-header">
+            <div class="cart-header-links">
+                <span onclick="switchToSection('wishlist')">Wishlist(0)</span>
+                <span onclick="switchToSection('account')">My Account</span>
+                <span onclick="switchToSection('cart')" class="active">Bag(0)</span>
+            </div>
+            <button class="cart-sidebar-close" id="cartSidebarClose">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+
+        <div class="cart-sidebar-body">
+            <div id="cartItemsList">
+                <!-- Cart items will be populated here -->
+            </div>
+            <div class="cart-empty-state" id="cartEmptyState">
+                <i class='bx bx-shopping-bag'></i>
+                <h3>Your bag is empty</h3>
+                <p>Looks like you haven't added any items to your bag yet.</p>
+                <button class="continue-shopping-btn" id="continueShopping">Continue Shopping</button>
+            </div>
+        </div>
+
+        <div class="cart-sidebar-footer" id="cartSidebarFooter">
+            <div class="cart-totals">
+                <div class="cart-subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartSidebarTotal">$0.00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="cartSidebarCheckout">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="cartOverlay"></div>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Premium Fragrance - Scentorium</title>
+    <meta name="description" content="Discover authentic luxury fragrances at Scentorium. Premium perfumes and colognes from the world's finest brands.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="product.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="desktop-header">
+            <h1><a href="index.html">Scentorium</a></h1>
+            <nav class="nav2-links">
+                <div class="search-container">
+                    <form class="search-form">
+                        <input type="text" placeholder="Search...">
+                        <button type="submit"><i class='bx bx-search-alt'></i></button>
+                    </form>
+                </div>
+                <ul>
+                    <li><a href="#account"><i class='bx bx-user'></i></a></li>
+                    <li><a href="#wishlist" style="position: relative;"><i class='bx bx-heart'></i><span class="wishlist-count">0</span></a></li>
+                    <li><a href="checkout.html" style="position: relative;"><i class='bx bx-shopping-bag'></i><span class="cart-count" id="cartCount">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav1-links">
+        <ul>
+            <li><a href="catalog.html">Shop By Brand</a></li>
+            <li><a href="catalog.html?category=men">Men</a></li>
+            <li><a href="catalog.html?category=women">Women</a></li>
+            <li><a href="catalog.html?category=unisex">Unisex</a></li>
+            <li><a href="catalog.html?category=gift-sets">Gift Sets</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#sale" class="REDSALE">Sale</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="product-main">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="catalog.html">Fragrances</a>
+                <span>/</span>
+                <span id="productBreadcrumb">Product</span>
+            </nav>
+
+            <!-- Product Section -->
+            <div class="product-section">
+                <!-- Left: Image Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="productMainImage" src="" alt="Product Image">
+                        <div class="sale-badge" id="saleBadge" style="display: none;">
+                            <span id="discountPercent">0%</span> OFF
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Product Info -->
+                <div class="product-details">
+                    <!-- Brand & Title -->
+                    <div class="product-header">
+                        <h1 class="brand-name" id="productBrand">Loading...</h1>
+                        <h2 class="product-title" id="productTitle">Loading Product...</h2>
+
+                        <!-- Rating -->
+                        <div class="rating-section">
+                            <div class="stars" id="productStars">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                            </div>
+                            <span class="rating-text" id="ratingText">(4.8) 127 Reviews</span>
+                        </div>
+                    </div>
+
+                    <!-- Pricing -->
+                    <div class="pricing">
+                        <div class="price-main" id="currentPrice">$0.00</div>
+                        <div class="price-original" id="priceSavings" style="display: none;">
+                            <span class="was-price">Was $<span id="originalPriceValue">0</span></span>
+                            <span class="save-amount">Save $<span id="saveAmount">0</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Short Description -->
+                    <div class="product-description">
+                        <p id="productDescription">Experience luxury fragrance crafted for sophistication.</p>
+                    </div>
+
+                    <!-- Key Features -->
+                    <div class="key-features">
+                        <div class="feature">
+                            <i class='bx bx-shield-check'></i>
+                            <span>100% Authentic</span>
+                        </div>
+                        <div class="feature">
+                            <i class='bx bx-package'></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="feature">
+                            <i class='bx bx-refresh'></i>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+
+                    <!-- Size & Quantity -->
+                    <div class="selection-section">
+                        <div class="size-selection">
+                            <label>Size:</label>
+                            <select class="size-select">
+                                <option value="100ml">100ML - $<span id="size100Price">0.00</span></option>
+                            </select>
+                        </div>
+
+                        <div class="quantity-selection">
+                            <label>Quantity:</label>
+                            <div class="quantity-controls">
+                                <button id="decreaseQty" class="qty-btn">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+                                <button id="increaseQty" class="qty-btn">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button id="addToCartBtn" class="add-to-cart">
+                            <i class='bx bx-shopping-bag'></i>
+                            Add to Cart - $<span id="buttonPrice">0.00</span>
+                        </button>
+
+                        <button id="addToWishlistBtn" class="wishlist-btn">
+                            <i class='bx bx-heart'></i>
+                        </button>
+                    </div>
+
+                    <button id="buyNowBtn" class="buy-now">
+                        Buy Now - Express Checkout
+                    </button>
+
+                    <!-- Trust Badges -->
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <i class='bx bx-award'></i>
+                            <span>Authorized Retailer</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class='bx bx-lock'></i>
+                            <span>Secure Payment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Information Section -->
+            <div class="product-information">
+                <div class="info-tabs">
+                    <div class="tab-navigation">
+                        <button class="tab-btn active" data-tab="description">Description</button>
+                        <button class="tab-btn" data-tab="notes">Fragrance Notes</button>
+                        <button class="tab-btn" data-tab="details">Details</button>
+                    </div>
+
+                    <div class="tab-content active" id="description-tab">
+                        <div class="info-section">
+                            <h3>Product Description</h3>
+                            <p id="fullDescription">Immerse yourself in luxury with this exceptional fragrance.</p>
+                        </div>
+                        <div class="fragrance-story">
+                            <h4>The Story</h4>
+                            <p id="fragranceStory">A masterpiece of perfumery art.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="notes-tab">
+                        <div class="info-section">
+                            <h3>Fragrance Notes</h3>
+                            <div class="notes-pyramid">
+                                <div class="note-tier top-notes">
+                                    <div class="note-icon">🌿</div>
+                                    <div class="note-content">
+                                        <h4>Top Notes</h4>
+                                        <p id="topNotes">Bergamot, Lemon, Pink Pepper</p>
+                                    </div>
+                                </div>
+                                <div class="note-tier heart-notes">
+                                    <div class="note-icon">🌸</div>
+                                    <div class="note-content">
+                                        <h4>Heart Notes</h4>
+                                        <p id="heartNotes">Rose, Jasmine, Lavender</p>
+                                    </div>
+                                </div>
+                                <div class="note-tier base-notes">
+                                    <div class="note-icon">🌰</div>
+                                    <div class="note-content">
+                                        <h4>Base Notes</h4>
+                                        <p id="baseNotes">Vanilla, Musk, Sandalwood</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="details-tab">
+                        <div class="info-section">
+                            <h3>Product Details</h3>
+                            <div class="details-grid">
+                                <div class="detail-card">
+                                    <div class="detail-icon">🏷️</div>
+                                    <div class="detail-info">
+                                        <span class="detail-label">Brand</span>
+                                        <span class="detail-value" id="detailBrand">-</span>
+                                    </div>
+                                </div>
+                                <div class="detail-card">
+                                    <div class="detail-icon">💧</div>
+                                    <div class="detail-info">
+                                        <span class="detail-label">Type</span>
+                                        <span class="detail-value" id="detailType">Eau de Parfum</span>
+                                    </div>
+                                </div>
+                                <div class="detail-card">
+                                    <div class="detail-icon">📏</div>
+                                    <div class="detail-info">
+                                        <span class="detail-label">Volume</span>
+                                        <span class="detail-value" id="detailSize">100ML</span>
+                                    </div>
+                                </div>
+                                <div class="detail-card">
+                                    <div class="detail-icon">⏰</div>
+                                    <div class="detail-info">
+                                        <span class="detail-label">Longevity</span>
+                                        <span class="detail-value">8-12 Hours</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Customer Reviews Section -->
+        <section class="reviews-section">
+            <div class="container">
+                <div class="reviews-header">
+                    <h2>Customer Reviews</h2>
+                    <p>See what our customers are saying about this fragrance</p>
+                </div>
+                
+                <div class="reviews-content">
+                    <!-- Reviews Summary -->
+                    <div class="reviews-summary">
+                        <div class="overall-rating">
+                            <span class="rating-number" id="overallRating">4.8</span>
+                            <div class="rating-stars" id="overallStars">
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                                <i class='bx bxs-star'></i>
+                            </div>
+                            <span id="reviewCount">Based on 127 reviews</span>
+                        </div>
+                        
+                        <!-- Rating Breakdown -->
+                        <div class="rating-breakdown">
+                            <div class="rating-bar-item">
+                                <span class="star-label">5 stars</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="rating-percent">75%</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="star-label">4 stars</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 20%"></div>
+                                </div>
+                                <span class="rating-percent">20%</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="star-label">3 stars</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 5%"></div>
+                                </div>
+                                <span class="rating-percent">5%</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="star-label">2 stars</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="rating-percent">0%</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span class="star-label">1 star</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="rating-percent">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Write Review Section -->
+                    <div class="write-review-section">
+                        <h4>Write a Review</h4>
+                        <form class="review-form" id="reviewForm">
+                            <div class="review-rating">
+                                <label>Your Rating:</label>
+                                <div class="star-rating" id="starRating">
+                                    <i class='bx bx-star' data-rating="1"></i>
+                                    <i class='bx bx-star' data-rating="2"></i>
+                                    <i class='bx bx-star' data-rating="3"></i>
+                                    <i class='bx bx-star' data-rating="4"></i>
+                                    <i class='bx bx-star' data-rating="5"></i>
+                                </div>
+                                <input type="hidden" id="selectedRating" value="0">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="reviewerName">Your Name:</label>
+                                <input type="text" id="reviewerName" placeholder="Enter your name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="reviewTitle">Review Title:</label>
+                                <input type="text" id="reviewTitle" placeholder="Summarize your review" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="reviewComment">Your Review:</label>
+                                <textarea id="reviewComment" rows="4" placeholder="Share your experience with this fragrance..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-review-btn">Submit Review</button>
+                        </form>
+                    </div>
+
+                    <!-- Filter and Sort -->
+                    <div class="reviews-controls">
+                        <div class="review-filters">
+                            <select id="reviewSort">
+                                <option value="newest">Newest First</option>
+                                <option value="oldest">Oldest First</option>
+                                <option value="highest">Highest Rated</option>
+                                <option value="lowest">Lowest Rated</option>
+                            </select>
+                            <select id="ratingFilter">
+                                <option value="all">All Ratings</option>
+                                <option value="5">5 Stars</option>
+                                <option value="4">4 Stars</option>
+                                <option value="3">3 Stars</option>
+                                <option value="2">2 Stars</option>
+                                <option value="1">1 Star</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Reviews List -->
+                    <div class="reviews-list" id="reviewsList">
+                        <!-- Reviews will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products -->
+        <section class="related-products">
+            <div class="container">
+                <h2>You May Also Like</h2>
+                <div class="related-grid" id="relatedProductsGrid">
+                    <!-- Related products will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="timescale-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon"><i class='bx bx-diamond'></i></div>
+                        <span class="logo-text">Scentorium</span>
+                    </div>
+                    <p class="brand-tagline">Crafting memorable moments through the art of fine fragrance</p>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Collections</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Men's Fragrances</a></li>
+                        <li><a href="#">Women's Fragrances</a></li>
+                        <li><a href="#">Unisex Scents</a></li>
+                        <li><a href="#">Gift Sets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-column-title">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>
